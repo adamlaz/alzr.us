@@ -20,7 +20,6 @@ if (alt.trim() === '') {
 
 <figure class="post-video">
   <video
-    src={src}
     poster={poster}
     width={width}
     height={height}
@@ -31,6 +30,8 @@ if (alt.trim() === '') {
     loop={loop}
     aria-label={alt}
   >
+    {/* A direct video src can fail while Astro parses the next page offscreen. */}
+    <source src={src} />
     <a href={src}>Download the clip</a>
   </video>
   {caption && <figcaption>{caption}</figcaption>}
