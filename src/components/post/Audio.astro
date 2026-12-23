@@ -50,7 +50,9 @@ const label = caption ? caption : 'Audio clip';
   </div>
 
   {/* No-JS / fallback floor: a real, working native player. */}
-  <audio class="native" data-native controls preload="none" src={src} aria-label={label}></audio>
+  <audio class="native" data-native controls preload="none" aria-label={label}>
+    <source src={src} />
+  </audio>
 
   {caption && <figcaption>{caption}</figcaption>}
 </figure>
@@ -664,7 +666,7 @@ const label = caption ? caption : 'Audio clip';
       const ctx = this.ctx;
       const W = this.cssW;
       const H = this.cssH;
-      if (!W || !H) return;
+      if (!W || !H || !this.fig.isConnected) return;
       const bg = getComputedStyle(this.fig).getPropertyValue('--bg').trim() || '#fff';
       ctx.clearRect(0, 0, W, H);
       ctx.fillStyle = bg;
@@ -913,6 +915,7 @@ const label = caption ? caption : 'Audio clip';
         this.render();
       });
       obs.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+      document.addEventListener('astro:before-swap', () => obs.disconnect(), { once: true });
     }
   }
 
