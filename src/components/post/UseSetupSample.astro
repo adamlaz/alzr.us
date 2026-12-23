@@ -1,0 +1,91 @@
+---
+/**
+ * <UseSetupSample> -- what the my-work helper prints at the end of a catch-up.
+ * The shape (receipt line, numbered judgment calls, the "numbers, all or none"
+ * ask, the closing tally) comes from the skill's own instructions. Every task
+ * name and count here is a generic placeholder, not output from a real board.
+ */
+const receipts = [
+  'Task A: In Progress -> In QA (its one linked pull request merged Tue, no unchecked to-dos)',
+  'Task B: Todo -> In Progress (you said you started it)',
+];
+const calls = [
+  'Task C: the flag is at 50%. Which Wednesday does it flip?',
+  'Task D: In Progress, nothing from you in 14 days. Still going, waiting on someone, done, or park it?',
+  'Task E: In QA and live. Mark Done? (Marking Done stamps the due date with today.)',
+];
+---
+
+<figure class="sample">
+  <div class="bar eyebrow">my-work, catch-up <span class="tag">placeholder tasks, real format</span></div>
+  <div class="out">
+    <p class="h">Moved for you</p>
+    {receipts.map((r) => <p class="ln">{r}</p>)}
+    <p class="h">Your call (reply with numbers, "all" or "none")</p>
+    {calls.map((c, i) => <p class="ln">{`${i + 1}. ${c}`}</p>)}
+    <p class="h">Now</p>
+    <p class="ln">N open tasks, N In Progress, N In QA</p>
+  </div>
+  <figcaption>
+    Built from the skill's own rules. Nothing here is output from a real board, and the skill posts nothing to Slack.
+  </figcaption>
+</figure>
+
+<style>
+  .sample {
+    margin: var(--space-xl) 0;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    overflow: hidden;
+    background: var(--surface);
+  }
+  .bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--space-2xs) var(--space-sm);
+    padding: var(--space-xs) var(--space-md);
+    border-bottom: 1px solid var(--rule);
+    color: var(--text-muted);
+  }
+  .tag {
+    color: var(--accent);
+  }
+  .out {
+    margin: 0;
+    padding: var(--space-md);
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    line-height: 1.6;
+    color: var(--text);
+    overflow-wrap: anywhere;
+  }
+  .out p {
+    margin: 0;
+    white-space: pre-wrap;
+  }
+  .h {
+    display: block;
+    margin-top: var(--space-xs);
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-size: 0.72rem;
+  }
+  .h:first-child {
+    margin-top: 0;
+  }
+  .ln {
+    display: block;
+    padding-left: 1.6ch;
+    text-indent: -1.6ch;
+  }
+  figcaption {
+    padding: var(--space-xs) var(--space-md) var(--space-sm);
+    border-top: 1px solid var(--rule);
+    font-size: 0.86rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+    text-wrap: pretty;
+  }
+</style>

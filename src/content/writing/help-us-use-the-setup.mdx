@@ -1,0 +1,187 @@
+---
+title: "Help people use the setup, don't automate it for them"
+date: 2026-11-28
+description: "I spent two minutes on a Saturday night thinking I'd solved our task board problem."
+draft: false
+ogTreatment: default
+pullQuote: "A status change takes about a second to undo. I'd still have to find everyone who read it."
+tags: ['ai-augmented-engineering', 'team-process', 'claude-code']
+depth: true
+---
+
+import UseSetupQaChart from '../../components/post/UseSetupQaChart.astro';
+import Depth from '../../components/post/Depth.astro';
+import UseSetupMessages from '../../components/post/UseSetupMessages.astro';
+import UseSetupFlipsChart from '../../components/post/UseSetupFlipsChart.astro';
+import Note from '../../components/post/Note.astro';
+import PullQuote from '../../components/post/PullQuote.astro';
+import UseSetupDesignsDiagram from '../../components/post/UseSetupDesignsDiagram.astro';
+import UseSetupSample from '../../components/post/UseSetupSample.astro';
+import Footnotes from '../../components/post/Footnotes.astro';
+
+I was going through our task board with my AI agent on a Saturday night and offered this bit of management advice.
+
+> team just needs to get better at grooming their own (including me)
+
+<UseSetupQaChart />
+
+I put the guy responsible for 45 of the 54 tasks in parentheses.
+
+When I went back and looked, most of mine should've been marked Done. They'd gotten lost in the sauce across a bunch of old AI chats.
+
+<Depth min={2}>
+
+I couldn't have told you from looking at the board which ones still needed testing.
+
+We ship changes all week. On Wednesdays we put together a release post so the rest of the company knows what changed. Everybody on our small product and engineering team shares one Notion board.
+
+</Depth>
+
+At 8:10 that night I told my agent to change the job that publishes our Wednesday release post. Any task in QA mentioned in the post would automatically move to Done.
+
+At 8:12 I told it to stop.
+
+<Depth max={2}>
+
+If the post says staff can use a new feature, is it done? Depends on whether we built it for our staff or we're trying it out on ourselves first.
+
+</Depth>
+
+<Depth min={3}>
+
+<UseSetupMessages />
+
+Nothing had gone up to GitHub or changed in Notion.
+
+</Depth>
+
+<Depth min={2}>
+
+I still like the definition of Done we came up with. Can the people we built it for use it? Great. Close it. If I want to watch the numbers for a week, give me a separate task with a date on it so I remember to go look.
+
+</Depth>
+
+<Depth min={3}>
+
+Say we turn a feature on for staff on Tuesday. If it's a change to the software we use to inspect home videos, staff might be everybody who'll ever use it. If it's a change to how a family signs in to see those videos, we might be trying it out on ourselves first.
+
+Both make perfectly good entries in a Wednesday release post. I'd like to hear from the person doing the work before I tell the rest of the company the second one's done.
+
+## I've had this job before
+
+I've managed teams of developers, testers, designers and support engineers spread across time zones. I like figuring out how to get everybody working in the same development environment or shipping on a predictable schedule. I also have a tendency to sit down before a Monday meeting and straighten out everybody's tasks for them.
+
+</Depth>
+
+Keep the board up to date for everybody long enough and they get used to you doing it for them. You end up being the bottleneck. And as soon as you stop doing it, it doesn't get done.
+
+<Depth min={3}>
+
+I found this in my old project management notes.
+
+> Stay out of the weeds so you can clear brush when needed.
+
+I was about to give myself that same job again, only this time I'd have my Mac do it on Wednesdays.
+
+</Depth>
+
+<Depth min={4}>
+
+## We already tried this once
+
+For a while, merging a pull request in GitHub could move the associated task in Notion to Done. If it took three pull requests to finish the work, the first one could close the task. Opening the second could put it back In Progress.
+
+I had my agents going back after merges and fixing the board.
+
+</Depth>
+
+<Depth min={5}>
+
+A release pull request could mention a whole changelog's worth of tasks. You'd think we could at least predict which ones would move.
+
+<UseSetupFlipsChart />
+
+On September 2 we followed one task through seven merges that mentioned it. Four moved it to Done. Two days later we tracked a different task. Three mentions, no moves.
+
+</Depth>
+
+<Depth min={4}>
+
+I'd turned that integration off four weeks earlier. That's how long I lasted.
+
+</Depth>
+
+I let my Mac go through my email, write my morning brief and edit my notes.<Note id="1" /> If it does something I don't like, I can generally undo it.
+
+<Depth min={2}>
+
+Moving a task out of New Requests can actually send a message to the person who asked for it. Even if nobody gets a notification, somebody who sees Done might go ahead and start their part.
+
+</Depth>
+
+<PullQuote>
+  A status change takes about a second to undo. I'd still have to find everyone who read it.
+</PullQuote>
+
+<Depth min={2}>
+
+## What I want help with
+
+</Depth>
+
+I'd love for an agent to go through my old chats and pull requests and ask me which of those 45 tasks it can close.
+
+That Saturday we put together a skill called `my-work` that anyone on the team can run with their own agent.<Note id="2" />
+
+<Depth min={2}>
+
+If I open a pull request for a task I own, the agent can move it to In Progress and tell me it did. If I've been helping you with one of yours, that work can go in my standup and the agent can suggest a comment for your task. You still get to decide what to do with it.
+
+</Depth>
+
+<Depth min={4}>
+
+<UseSetupDesignsDiagram />
+
+If the only pull request for my task merges and I've checked everything off, it can move the task into QA. Several pull requests? Ask me. If it's already live, offer to close it. Marking Done on our board replaces the due date with today's date. Putting the status back doesn't get me the old date back.
+
+</Depth>
+
+<Depth min={5}>
+
+Here's what that looks like with made-up tasks.
+
+<UseSetupSample />
+
+Take Task C. The agent can read the feature flag and tell me it's at 50%. I can tell it whether that's as far as we meant to go this week. If it's staying there until I check a number on Friday, put that on my list for Friday.
+
+Two dry runs on my own tasks turned up a couple of easy ways to have a very successful week. One query looked for the wrong kind of status and came back empty. Another stopped at 100 rows. If you're going to ask an agent what's left, try it on a day you already know the answer.
+
+</Depth>
+
+<Depth min={3}>
+
+About half the product team doesn't open pull requests. I tried a read-only version on a designer's work and on the work of a teammate in floor operations. It's pretty humbling how little you know about somebody's week if your best source is GitHub.
+
+</Depth>
+
+I'm also trying to write shorter tasks for humans. For [a change we made to our inspection software](/writing/review-the-contracts-not-the-pixels/), I'd write something like this.
+
+> Play the next tape automatically so the person inspecting a box of eleven tapes doesn't have to hit the space bar eleven times.
+
+The agent can keep its own to-do list in the chat. Anybody on the floor with a box of tapes can tell me whether that task is done.
+
+Which is handy, because by Monday morning there's a pretty good chance I won't remember which chat it was.
+
+<Footnotes
+  notes={[
+    {
+      id: '1',
+      body: "I wrote about protecting my hand edits in <a href=\"/writing/treating-a-notes-app-like-production/\">Treating a notes app like production</a>.",
+    },
+    {
+      id: '2',
+      body: "The skill runs in the person's own session. It shows them what it changed and what it still needs them to decide.",
+    },
+  ]}
+/>

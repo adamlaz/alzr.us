@@ -2,65 +2,85 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
-const updated = new Date('2026-08-15');
+const updated = new Date('2026-12-22');
 const formatted = updated.toLocaleDateString('en-US', {
   year: 'numeric',
   month: 'long',
   day: 'numeric',
+  timeZone: 'UTC',
 });
 
-const posts = (await getCollection('writing', ({ data }) => import.meta.env.DEV || !data.draft)).sort(
+const posts = (await getCollection('writing', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.date.getTime() - a.data.date.getTime(),
 );
 const latest = posts[0];
 ---
 
-<BaseLayout title="Now -- alzr.us" description="What Adam Lazarus is working on this month.">
+<BaseLayout title="Now -- alzr.us" description="What Adam Lazarus is working on this month, and what's next.">
   <h1 class="route-title" transition:name="route-now">Now</h1>
   <p class="kicker">
-    A <a href="https://nownownow.com/about" rel="external">/now page</a>: what's actually
-    on my desk this month. The longer arc is on <a href="/projects">Work</a>.
+    I keep this <a href="https://nownownow.com/about" rel="external">/now page</a> for the
+    stuff I'm working on lately. For the longer version, see <a href="/projects">Work</a>.
   </p>
 
+  <h2 class="now-heading eyebrow">This month</h2>
   <ul class="now-list">
     <li>
-      <strong>Day job-</strong> the senior mobile hire from the
-      <a href="/writing/the-interview-after-the-research">hiring posts</a> landed and
-      started; the research workflow behind it got packaged as a kit a teammate now
-      runs (<a href="/writing/giving-the-brief-away">that story</a>), and it's pointed
-      at an engineering-leadership search next.
+      <strong>Day job-</strong> I spent five weeks working through the tickets Support sent
+      to engineering. My favorite clue came from a woman who saw the
+      <a href="/writing/thirteen-rounds-of-support-escalations/">photo count in her library</a>
+      flash up for a split second. Then the page went blank.
     </li>
     <li>
-      <strong>Advisory-</strong> the diagnostic I owed a write-up finally has one-
-      <a href="/writing/nine-hypotheses-three-days-onsite">Nine hypotheses, three days
-      onsite</a>. The survey package is in the client's hands for the 90-day re-run.
+      <strong>Wednesdays-</strong> we're making
+      <a href="/writing/a-release-reel-on-a-120-bpm-grid/">videos of what we shipped</a>
+      so the rest of the company can see how it works. I used to do this for a living.
+      Now I can go to bed and have a five-minute cut waiting for me in the morning.
+      I gave the first one a C-.
     </li>
     <li>
-      <strong>Writing-</strong> five drafts cleared the editorial gate in one August push;
-      twelve posts on the site now.{
+      <strong>On my TV-</strong> <a href="/writing/tiny-tampa-bay/">Tiny Tampa Bay</a>.
+      I wanted a little model airport with real planes coming and going. I ended up
+      putting in a Follow button so I could watch a tanker go under the Sunshine Skyway.
+    </li>
+    <li>
+      <strong>Writing-</strong> I've got <a href="/writing/">{posts.length} posts</a> up now.{
         latest && (
           <Fragment>
             {' '}
-            Latest- <a href={`/writing/${latest.id}`}>{latest.data.title}</a>.
+            Most recent- <a href={`/writing/${latest.id}/`}>{latest.data.title}</a>
           </Fragment>
         )
       }
     </li>
+  </ul>
+
+  <h2 class="now-heading eyebrow">Next</h2>
+  <ul class="now-list">
     <li>
-      <strong>Personal tooling-</strong> the morning vault automation keeps growing-
-      newest pieces are a drafted daily standup and reply drafts for texts I haven't
-      answered (drafts only; nothing sends itself). The 3D printer queue is its own
-      backlog now- see <a href="/writing/cad-by-conversation">CAD by conversation</a>.
+      <strong>Support-</strong> if we know whose order it is and the files are in cold
+      storage, I'd like the person on the phone with the customer to be able to hit
+      Restore. I still owe them that button.
+    </li>
+    <li>
+      <strong>Hiring-</strong> the four roles that drew
+      <a href="/writing/816-applications-in-32-hours/">816 applications in 32 hours</a>
+      have me thinking about how much of an interview we can spend working on a problem
+      together. That's usually the part I enjoy most.
     </li>
   </ul>
 
   <p class="updated">
-    Last updated: <time datetime={updated.toISOString()}>{formatted}</time>
+    Last updated <time datetime={updated.toISOString()}>{formatted}</time>
   </p>
 </BaseLayout>
 
 <style>
-  /* .kicker is a shared primitive in global.css. */
+  /* .kicker and .eyebrow are shared primitives in global.css. */
+  .now-heading {
+    margin: var(--space-xl) 0 0;
+  }
+
   .now-list {
     list-style: none;
     margin: 0;

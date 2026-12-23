@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="230" viewBox="0 0 420 230">
+<g font-family="'Inter Variable', system-ui, sans-serif" font-size="15" fill="#eceae4">
+
+<rect x="34" y="14" width="91.5" height="180" rx="0" fill="#2b2b33"/>
+<text x="79.8" y="30" font-size="13.5" text-anchor="middle" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace">staff/25</text>
+<rect x="125.5" y="14" width="91.5" height="180" rx="0" fill="none"/>
+<text x="171.3" y="30" font-size="13.5" text-anchor="middle" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace">staff/50</text>
+<rect x="217" y="14" width="183" height="180" rx="0" fill="#2b2b33"/>
+<text x="308.5" y="30" font-size="13.5" text-anchor="middle" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace">on</text>
+<path d="M34 194 L400 194" fill="none" stroke="#2b2b33" stroke-width="1" stroke-linecap="round"/>
+<text x="26" y="199" font-size="13.5" text-anchor="end" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace">0%</text>
+<path d="M34 154.5 L400 154.5" fill="none" stroke="#2b2b33" stroke-width="1" stroke-linecap="round"/>
+<text x="26" y="159.5" font-size="13.5" text-anchor="end" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace">10%</text>
+<path d="M34 115 L400 115" fill="none" stroke="#2b2b33" stroke-width="1" stroke-linecap="round"/>
+<text x="26" y="120" font-size="13.5" text-anchor="end" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace">20%</text>
+
+<text x="26" y="80.5" font-size="13.5" text-anchor="end" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace">30%</text>
+<path d="M34 36 L400 36" fill="none" stroke="#2b2b33" stroke-width="1" stroke-linecap="round"/>
+<text x="26" y="41" font-size="13.5" text-anchor="end" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace">40%</text>
+<path d="M34 75.5 L400 75.5" fill="none" stroke="#8fa1ef" stroke-width="1.75" stroke-dasharray="5 4" stroke-linecap="round"/>
+<text x="38" y="68.5" font-size="13.5" font-weight="600" fill="#8fa1ef">30% limit</text>
+<path d="M34 194 L400 194" fill="none" stroke="#5c5c64" stroke-width="1" stroke-linecap="round"/>
+<text x="34" y="218" font-size="13.5" text-anchor="middle" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace">0h</text>
+<text x="125.5" y="218" font-size="13.5" text-anchor="middle" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace">7h</text>
+<text x="217" y="218" font-size="13.5" text-anchor="middle" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace">14h</text>
+<text x="308.5" y="218" font-size="13.5" text-anchor="middle" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace">21h</text>
+<text x="400" y="218" font-size="13.5" text-anchor="middle" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace">28h</text>
+<path d="M86.3 128.2 L99.4 124.3 L112.4 118.8 L125.5 111.7 L164.7 101.1 L177.8 104.2 L190.9 125.9 L203.9 124.3 L217 126.3 L243.1 115 L256.2 128.2 L269.3 133.2 L282.4 124.3 L295.4 115 L308.5 115 L321.6 91 L334.6 101.8 L347.7 97.9 L360.8 75.5 L373.9 91.3 L386.9 76.7 L400 70.6" fill="none" stroke="#eceae4" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="86.3" cy="128.2" r="4.5" fill="#08090c" stroke="#eceae4" stroke-width="2"/>
+<circle cx="99.4" cy="124.3" r="4.5" fill="#08090c" stroke="#eceae4" stroke-width="2"/>
+<circle cx="112.4" cy="118.8" r="4.5" fill="#eceae4" stroke="#08090c" stroke-width="1.5"/>
+<circle cx="125.5" cy="111.7" r="4.5" fill="#eceae4" stroke="#08090c" stroke-width="1.5"/>
+<circle cx="164.7" cy="101.1" r="4.5" fill="#08090c" stroke="#eceae4" stroke-width="2"/>
+<circle cx="177.8" cy="104.2" r="4.5" fill="#eceae4" stroke="#08090c" stroke-width="1.5"/>
+<circle cx="190.9" cy="125.9" r="4.5" fill="#eceae4" stroke="#08090c" stroke-width="1.5"/>
+<circle cx="203.9" cy="124.3" r="4.5" fill="#eceae4" stroke="#08090c" stroke-width="1.5"/>
+<circle cx="217" cy="126.3" r="4.5" fill="#eceae4" stroke="#08090c" stroke-width="1.5"/>
+<circle cx="243.1" cy="115" r="4.5" fill="#08090c" stroke="#eceae4" stroke-width="2"/>
+<circle cx="256.2" cy="128.2" r="4.5" fill="#08090c" stroke="#eceae4" stroke-width="2"/>
+<circle cx="269.3" cy="133.2" r="4.5" fill="#08090c" stroke="#eceae4" stroke-width="2"/>
+<circle cx="282.4" cy="124.3" r="4.5" fill="#08090c" stroke="#eceae4" stroke-width="2"/>
+<circle cx="295.4" cy="115" r="4.5" fill="#eceae4" stroke="#08090c" stroke-width="1.5"/>
+<circle cx="308.5" cy="115" r="4.5" fill="#eceae4" stroke="#08090c" stroke-width="1.5"/>
+<circle cx="321.6" cy="91" r="4.5" fill="#eceae4" stroke="#08090c" stroke-width="1.5"/>
+<circle cx="334.6" cy="101.8" r="4.5" fill="#eceae4" stroke="#08090c" stroke-width="1.5"/>
+<circle cx="347.7" cy="97.9" r="4.5" fill="#eceae4" stroke="#08090c" stroke-width="1.5"/>
+<circle cx="360.8" cy="75.5" r="4.5" fill="#eceae4" stroke="#08090c" stroke-width="1.5"/>
+<circle cx="373.9" cy="91.3" r="4.5" fill="#eceae4" stroke="#08090c" stroke-width="1.5"/>
+<circle cx="386.9" cy="76.7" r="4.5" fill="#eceae4" stroke="#08090c" stroke-width="1.5"/>
+<circle cx="400" cy="70.6" r="7" fill="#8fa1ef" stroke="#08090c" stroke-width="2"/>
+<text x="388" y="48.6" font-size="18" font-weight="600" text-anchor="end" fill="#8fa1ef" font-family="'Fraunces Variable', 'Iowan Old Style', Georgia, serif">31.2%</text>
+<text x="388" y="64.6" font-size="13.5" text-anchor="end" fill="#b9b7b1">25 of 80</text>
+</g>
+</svg>

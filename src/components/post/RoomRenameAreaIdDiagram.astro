@@ -1,0 +1,14 @@
+---
+import lightSvg from '../../assets/diagrams/room-rename-area-id-light.svg?raw';
+import darkSvg from '../../assets/diagrams/room-rename-area-id-dark.svg?raw';
+import Chart from './Chart.astro';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  title="Why the areas were recreated"
+  caption="An area's name is editable. Its ID is not."
+>
+  Two rows. Renaming in place: the area labeled Living Room with ID living_room becomes Piano Room but keeps the ID living_room, which leaks into every area-targeted automation written later. Recreating: a new area with ID piano_room is created, that room's devices and entity overrides move into it, and the old living_room area is deleted last. The cost is that the new area loses its picture, icon and Google Home link.
+</Chart>

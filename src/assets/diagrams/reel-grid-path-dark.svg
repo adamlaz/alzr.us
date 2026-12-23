@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="344" viewBox="0 0 420 344">
+<g font-family="'Inter Variable', system-ui, sans-serif" font-size="15" fill="#eceae4">
+<path d="M14 33 L14 69" fill="none" stroke="#5c5c64" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="14" cy="24" r="7" fill="#08090c" stroke="#eceae4" stroke-width="2"/>
+<text x="38" y="29" font-size="17" font-weight="600" fill="#eceae4">Release page</text>
+<text x="38" y="49" font-size="14" fill="#b9b7b1">what shipped, read by an agent</text>
+<path d="M14 87 L14 123" fill="none" stroke="#5c5c64" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="14" cy="78" r="7" fill="#8fa1ef" stroke="#08090c" stroke-width="2"/>
+<text x="38" y="83" font-size="17" font-weight="600" fill="#8fa1ef">Script gate</text>
+<text x="38" y="103" font-size="14" fill="#b9b7b1">a person approves the words first</text>
+<path d="M14 141 L14 177" fill="none" stroke="#5c5c64" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="14" cy="132" r="7" fill="#08090c" stroke="#eceae4" stroke-width="2"/>
+<text x="38" y="137" font-size="17" font-weight="600" fill="#eceae4">Render</text>
+<text x="38" y="157" font-size="14" fill="#b9b7b1">one clip per story, one music track</text>
+<path d="M14 195 L14 231" fill="none" stroke="#5c5c64" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="14" cy="186" r="7" fill="#08090c" stroke="#eceae4" stroke-width="2"/>
+<text x="38" y="191" font-size="17" font-weight="600" fill="#eceae4">Slack post</text>
+<text x="38" y="211" font-size="14" fill="#b9b7b1">three lines and a Watch button</text>
+<path d="M14 249 L14 285" fill="none" stroke="#5c5c64" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="14" cy="240" r="7" fill="#08090c" stroke="#eceae4" stroke-width="2"/>
+<text x="38" y="245" font-size="17" font-weight="600" fill="#eceae4">Thread</text>
+<text x="38" y="265" font-size="14" fill="#b9b7b1">one reply per story, with a thumbnail</text>
+
+<circle cx="14" cy="294" r="7" fill="#8fa1ef" stroke="#08090c" stroke-width="2"/>
+<text x="38" y="299" font-size="17" font-weight="600" fill="#eceae4">Player</text>
+<text x="38" y="319" font-size="14" fill="#b9b7b1">plays every story back to back</text>
+<rect x="290" y="60" width="118" height="44" rx="3" fill="none" stroke="#8fa1ef" stroke-width="1.25"/>
+<text x="349" y="78" font-size="14" text-anchor="middle" fill="#8fa1ef">nothing renders</text><text x="349" y="96" font-size="14" text-anchor="middle" fill="#8fa1ef">before the yes</text>
+</g>
+</svg>

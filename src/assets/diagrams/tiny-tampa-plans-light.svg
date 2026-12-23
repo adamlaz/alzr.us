@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="286" viewBox="0 0 420 286">
+<g font-family="'Inter Variable', system-ui, sans-serif" font-size="15" fill="#1c1d24">
+
+<rect x="0" y="6" width="150" height="56" rx="3" fill="none" stroke="#8a8a90" stroke-width="1.5"/>
+<text x="12" y="30" font-size="14.5" font-weight="600">Claude Code plan</text>
+<text x="12" y="49" font-size="13.5" fill="#55565f">first draft</text>
+<rect x="0" y="78" width="150" height="56" rx="3" fill="none" stroke="#8a8a90" stroke-width="1.5"/>
+<text x="12" y="102" font-size="14.5" font-weight="600">Antigravity plan</text>
+<text x="12" y="121" font-size="13.5" fill="#55565f">asked for separately</text>
+<path d="M150 34 L218 62" fill="none" stroke="#1c1d24" stroke-width="2" stroke-linecap="round"/><path d="M210 56 L218 62 L210 68" fill="none" stroke="#1c1d24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 106 L218 78" fill="none" stroke="#1c1d24" stroke-width="2" stroke-linecap="round"/><path d="M210 72 L218 78 L210 84" fill="none" stroke="#1c1d24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="224" y="14" width="196" height="112" rx="3" fill="none" stroke="#2f3eb0" stroke-width="2.5"/>
+<text x="238" y="42" font-size="15.5" font-weight="600">One unified plan</text>
+<text x="238" y="64" font-size="22" font-weight="500" fill="#2f3eb0" font-family="'Fraunces Variable', 'Iowan Old Style', Georgia, serif">397 lines</text>
+<text x="238" y="88" font-size="13.5" fill="#55565f">ends in a log of where</text>
+<text x="238" y="106" font-size="13.5" fill="#55565f">they disagreed, and why</text>
+<path d="M0 160 L420 160" fill="none" stroke="#c9c9cc" stroke-width="1" stroke-linecap="round"/>
+<text x="0" y="190" font-size="15.5" font-weight="600">One disagreement the log settled</text>
+<rect x="0" y="204" width="190" height="62" rx="3" fill="none" stroke="#8a8a90" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="10" y="227" font-size="14.5" font-weight="600">Rotate flat sprites</text>
+<text x="10" y="247" font-size="13.5" fill="#55565f">about 1.4x stretch at</text>
+<text x="10" y="262" font-size="13.5" fill="#55565f">some headings</text>
+<path d="M194 235 L226 235" fill="none" stroke="#1c1d24" stroke-width="2" stroke-linecap="round"/><path d="M218 229 L226 235 L218 241" fill="none" stroke="#1c1d24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="230" y="204" width="190" height="62" rx="3" fill="none" stroke="#2f3eb0" stroke-width="2.5"/>
+<text x="240" y="227" font-size="14.5" font-weight="600">Draw projected polygons</text>
+<text x="240" y="247" font-size="13.5" fill="#55565f">the plan changed to this</text>
+<text x="240" y="262" font-size="13.5" fill="#55565f">before any code</text>
+</g>
+</svg>

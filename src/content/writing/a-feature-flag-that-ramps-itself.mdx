@@ -1,0 +1,263 @@
+---
+title: "Did Grandma get to see the pictures?"
+date: 2026-12-18
+description: "Our hourly checks missed a 41-hour outage. A week later a Python script called off a rollout even though all 559 link checks had passed."
+draft: false
+ogTreatment: default
+pullQuote: "I gave the script a full day to change its mind after it let everybody in. It needed fourteen hours."
+tags: ['ai-augmented-engineering', 'automation', 'observability']
+depth: true
+---
+
+import Depth from '../../components/post/Depth.astro';
+import FlagRampBlindspotDiagram from '../../components/post/FlagRampBlindspotDiagram.astro';
+import Note from '../../components/post/Note.astro';
+import FlagRampStatesDiagram from '../../components/post/FlagRampStatesDiagram.astro';
+import PullQuote from '../../components/post/PullQuote.astro';
+import FlagRampReadingsChart from '../../components/post/FlagRampReadingsChart.astro';
+import FlagRampMessages from '../../components/post/FlagRampMessages.astro';
+import FlagRampGapDiagram from '../../components/post/FlagRampGapDiagram.astro';
+import Footnotes from '../../components/post/Footnotes.astro';
+
+I had family in town the week of Thanksgiving. I was out to lunch when I got word that people were having trouble opening links to family photos.
+
+<Depth min={2}>
+
+Say you send your grandmother a link. You have an account with us. Chances are she doesn't, so we ask her to sign in as a guest.
+
+</Depth>
+
+For about 41 hours we'd sign a guest in, sign them right back out and ask them to sign in again. Views of shared pages fell about 95%.
+
+<Depth min={3}>
+
+We were moving sign-in from one system to another. The plan said to move guests over before we started ending sessions on the old system. We got those out of order. The old system was still signing guests in. On the very next request, the new code threw that session away.
+
+</Depth>
+
+<Depth min={4}>
+
+You could line the two events up almost one for one. A guest signed in. We ended a session. We'd put a check in place for unexpected changes to memberships and server errors. Ending sessions was exactly what we'd asked the system to do.
+
+<FlagRampBlindspotDiagram />
+
+</Depth>
+
+<Depth max={2}>
+
+We were changing how guests signed in. We'd started ending sessions on the old system while it was still the one signing them in.
+
+</Depth>
+
+Our hourly checks missed it. A teammate and Support caught it.
+
+I opened nodeterm, the app I use to work with my AI agents from my phone. While I was still out, we figured out what had happened and got the fixes underway.
+
+<Depth min={2}>
+
+I could start fixing the sign-in page on my phone. Your grandmother couldn't open a picture on hers.
+
+</Depth>
+
+<Depth min={3}>
+
+## Grandma
+
+A few jobs ago I worked on getting downtime at a software company down from days a month to minutes. Later I helped move hundreds of thousands of e-commerce subscriptions without taking the store down. Going into a migration I want to know exactly what we'd have to see to call it off.
+
+I've got a page of product principles I've kept for years. One says I ought to be able to tie anything we're building to a number somebody outside engineering cares about. The very next heading is *Grandma*. How would she describe the experience if you asked her?
+
+We hadn't thought to count how many people got to see the pictures.
+
+</Depth>
+
+<Depth min={2}>
+
+On November 24 we turned off the change that was signing guests back out. We also put a check in the code so we couldn't turn it back on until we'd moved guests over.
+
+</Depth>
+
+<Depth min={3}>
+
+## Back to staff
+
+The next morning we tried moving guests over by hand. I wanted to know how many people got to the pictures within ten minutes of giving us their email address.
+
+Even on the old sign-in page we had no record of a view for 22.6% of the previous week's 1,055 submissions. People get interrupted. They switch devices. Sometimes we just miss the event.
+
+On the new one, 15 of the first 27 guests we looked at in regular browsers had no recorded view. My instructions that morning were three words.
+
+> back to staff.
+
+That put everybody outside the company back on the old sign-in. I wanted to be able to try again without depending on me being around to type those three words.
+
+</Depth>
+
+<Depth min={2}>
+
+If we called off a rollout too soon, people went back to a page we knew worked and I lost a day or two. Let a bad change through and somebody was on the phone trying to walk a relative through a link we'd broken.
+
+</Depth>
+
+<Depth max={1}>
+
+We turned off the change. The next time we tried moving guests over, I wanted to count how many got as far as the pictures.
+
+</Depth>
+
+I gave a Python script permission to put everybody back on the old sign-in if more than 30% of guests had no recorded view within ten minutes of entering their email.<Note id="1" />
+
+<Depth min={4}>
+
+At 5% of the links it could've taken days to get 20 submissions. We started with a quarter, then half, then all of them. I gave the script a minimum of six hours at each partial step.
+
+</Depth>
+
+<Depth min={5}>
+
+There were two ways out early. After just ten guests, more than half missing a view was enough to stop. Separately, if more than 20% of at least 20 checks of the links themselves failed or timed out, we stopped there too.
+
+<FlagRampStatesDiagram />
+
+The script ran once an hour on my Mac. On December 1 it took 14 hours to work up to everybody. We missed five views out of 24 at the first step and six out of 35 at the second.
+
+</Depth>
+
+<Depth min={3}>
+
+<PullQuote>
+  I gave the script a full day to change its mind after it let everybody in.
+</PullQuote>
+
+</Depth>
+
+<Depth min={4}>
+
+Eleven hours in we had 12 misses out of 40. Exactly 30%. The rule was *more than*, so it held. Two hours later we were back under.
+
+<FlagRampReadingsChart />
+
+</Depth>
+
+At 1:23 p.m. Eastern on December 2 the script called it off. All 559 link checks had passed. Of the 80 guests who'd actually tried to get in, 25 had no recorded view. The log said 31.2%.
+
+<Depth min={2}>
+
+## What the Back button did
+
+Of those 25 people, 24 never got through the page where you type the code we email you.
+
+</Depth>
+
+<Depth min={3}>
+
+Here's one way to get stuck. You type in your email address and go get the code. Somewhere in there you hit Back.
+
+You've just asked us for a new code, which invalidates the one you went to get.
+
+This is a fairly uncharitable interpretation of the word *Back*.
+
+</Depth>
+
+<Depth min={2} max={2}>
+
+Hitting Back could send you a new code and invalidate the one you went to get.
+
+</Depth>
+
+<Depth min={2}>
+
+We changed that page. For 255 seconds after we send a code, coming back gives you the option to enter the one you already have.
+
+</Depth>
+
+<Depth min={3}>
+
+## Why I waived my own six-hour rule
+
+</Depth>
+
+<Depth min={3} max={3}>
+
+I'd set the script up to wait at least six hours at a quarter of the links and another six at half.
+
+</Depth>
+
+<Depth min={3}>
+
+We tried again on Thursday, December 17. We were scheduled to start ending the old sessions again Friday morning. At the script's pace we'd have everybody on the new sign-in overnight or early Friday. I wanted the afternoon to watch it.
+
+I paused the script at 25% and moved us to 50% by hand. I kept the 30% cutoff.
+
+</Depth>
+
+<Depth min={4}>
+
+After three hours and 41 minutes we had 66 guests, 17 misses and no failures in 478 link checks. I took it the rest of the way.
+
+</Depth>
+
+<Depth min={5}>
+
+<FlagRampMessages />
+
+The live switch said everybody was in. The 50 next to it was left over from the previous step and had no effect. The last thing the script remembered doing was turning on a quarter of the links. It was still paused.
+
+<FlagRampGapDiagram />
+
+I'd given it two ways to know when I'd taken over. It could see a pause file or notice that somebody had changed a setting since its last write. I hadn't given it a way to tell that I was done.
+
+</Depth>
+
+<Depth min={3} max={3}>
+
+I took it the rest of the way that afternoon.
+
+</Depth>
+
+<Depth min={2}>
+
+We changed how we counted, too. Suppose you open a link on your laptop and finish signing in on the phone you used to check your email. As far as the laptop is concerned you never came back.
+
+</Depth>
+
+<Depth max={1}>
+
+We fixed a problem with the emailed codes and tried again.
+
+</Depth>
+
+By the morning of December 18 we had 315 submissions on the new sign-in. Using the original measure, 63 had no recorded view. That's 20%. Give us credit for a completed sign-in on another device and it's 56, or 17.8%.<Note id="2" />
+
+<Depth min={2}>
+
+Both numbers were under 30%. We turned the original change back on that morning. This time we could see the old sessions ending with guests already on the new system.
+
+</Depth>
+
+<Depth min={3}>
+
+I'd be giving the fix to the Back button a little too much credit if I compared 17.8% directly to 31.2%. Seven people moved from one column to the other because I changed how we counted.
+
+</Depth>
+
+<Depth max={2}>
+
+That's seven people we've moved into the success column by changing the definition.
+
+</Depth>
+
+I can tell you all seven signed in. I still can't tell you if they got to see the pictures.
+
+<Footnotes
+  notes={[
+    {
+      id: '1',
+      body: "The 30% rule needed at least 20 guests. We took each person's first submission per step, skipped the latest ten minutes and counted views in the same session if the analytics ID changed.",
+    },
+    {
+      id: '2',
+      body: "We matched a sign-in on another device only if it happened within the same ten-minute window. A page view and a completed sign-in are different events.",
+    },
+  ]}
+/>

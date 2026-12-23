@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="216" viewBox="0 0 420 216">
+<g font-family="'Inter Variable', system-ui, sans-serif" font-size="15" fill="#1c1d24">
+<text x="0" y="16" font-size="18" font-weight="500" font-family="'Fraunces Variable', 'Iowan Old Style', Georgia, serif">Sept 2</text>
+<text x="76" y="16" font-size="14.5" fill="#55565f">4 of 7 merges flipped the task</text>
+<circle cx="12" cy="56" r="10" fill="#2f3eb0" stroke="#2f3eb0" stroke-width="2"/>
+<circle cx="46" cy="56" r="10" fill="#2f3eb0" stroke="#2f3eb0" stroke-width="2"/>
+<circle cx="80" cy="56" r="10" fill="#2f3eb0" stroke="#2f3eb0" stroke-width="2"/>
+<circle cx="114" cy="56" r="10" fill="#2f3eb0" stroke="#2f3eb0" stroke-width="2"/>
+<circle cx="148" cy="56" r="10" fill="#f6f5f1" stroke="#1c1d24" stroke-width="2"/>
+<circle cx="182" cy="56" r="10" fill="#f6f5f1" stroke="#1c1d24" stroke-width="2"/>
+<circle cx="216" cy="56" r="10" fill="#f6f5f1" stroke="#1c1d24" stroke-width="2"/>
+<text x="0" y="112" font-size="18" font-weight="500" font-family="'Fraunces Variable', 'Iowan Old Style', Georgia, serif">Sept 4</text>
+<text x="76" y="112" font-size="14.5" fill="#55565f">0 of 3 merges flipped the task</text>
+<circle cx="12" cy="152" r="10" fill="#f6f5f1" stroke="#1c1d24" stroke-width="2"/>
+<circle cx="46" cy="152" r="10" fill="#f6f5f1" stroke="#1c1d24" stroke-width="2"/>
+<circle cx="80" cy="152" r="10" fill="#f6f5f1" stroke="#1c1d24" stroke-width="2"/>
+<circle cx="8" cy="202" r="6.5" fill="#2f3eb0" stroke="#2f3eb0" stroke-width="2"/>
+<text x="22" y="207" font-size="13.5" fill="#55565f">Moved to Done</text>
+<circle cx="160" cy="202" r="6.5" fill="#f6f5f1" stroke="#1c1d24" stroke-width="2"/>
+<text x="174" y="207" font-size="13.5" fill="#55565f">Nothing happened</text>
+</g>
+</svg>

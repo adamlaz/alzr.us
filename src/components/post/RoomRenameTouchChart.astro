@@ -1,0 +1,14 @@
+---
+import lightSvg from '../../assets/diagrams/room-rename-touch-light.svg?raw';
+import darkSvg from '../../assets/diagrams/room-rename-touch-dark.svg?raw';
+import Chart from './Chart.astro';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  title="Two room renames and a cleanup in the TV Room"
+  caption="We moved devices between two pairs of areas. The ID count includes the TV Room. Each bar below counts references to old IDs in one file or dashboard."
+>
+  We renamed two areas and updated 22 devices. The work across three rooms covered 304 entity IDs, 135 enabled and 169 disabled. 133 of the disabled ones are Z-Wave config entities on three scene controllers. The old IDs were typed into six YAML files, 85 occurrences in all: scenes 26, scene controllers 24, templates 10, scripts 10, big TV 9, routines 6. They were also in three dashboards, 12 occurrences: areas 6, main 3, rooms 3.
+</Chart>

@@ -1,0 +1,216 @@
+---
+title: "I finally told Home Assistant what I call the rooms"
+date: 2026-10-04
+description: "An AI agent changed 304 IDs in seven minutes. I figure that saved me about zero minutes."
+draft: false
+ogTreatment: default
+pullQuote: "Before AI, I probably wouldn't have even changed the room names."
+tags: ['home-automation', 'ai-augmented-engineering', 'home-assistant']
+depth: true
+---
+
+import Note from '../../components/post/Note.astro';
+import Depth from '../../components/post/Depth.astro';
+import RoomRenameTouchChart from '../../components/post/RoomRenameTouchChart.astro';
+import RoomRenameAreaIdDiagram from '../../components/post/RoomRenameAreaIdDiagram.astro';
+import RoomRenameRunChart from '../../components/post/RoomRenameRunChart.astro';
+import RoomRenameVoiceChart from '../../components/post/RoomRenameVoiceChart.astro';
+import PullQuote from '../../components/post/PullQuote.astro';
+import Footnotes from '../../components/post/Footnotes.astro';
+
+The ceiling fan in my Blue Room has a little ring of light on it. If there's a good chance of rain in the next few hours, the ring turns light blue. If it's actually raining, it turns a much deeper blue. A nearby lightning strike turns it violet.<Note id="1" />
+
+That has absolutely nothing to do with why I call it the Blue Room. The room's blue.
+
+You can probably guess what's in the Piano Room.
+
+Somewhere along the way I quit calling those rooms the Sunroom and the Living Room. I just never got around to telling Home Assistant.
+
+<Depth min={2}>
+
+I've been messing around with home automation for as long as I can remember. I probably started with lights. I still get a kick out of coming home after dark and having the lights come on for me. When I leave, the lights and TV turn themselves off. I can pull up my dashboard and see pictures of today's mail and a list of the packages on their way to me.
+
+</Depth>
+
+<Depth min={3}>
+
+You'd think somewhere in there I'd have taken a couple of minutes to change two names.
+
+I know how this goes. I change Living Room to Piano Room. The next time I want to fiddle with what the big button on the wall does, I go looking for `light.piano_room_lights`. It's still called `light.living_room_lights`.
+
+Now I've got a Piano Room on my dashboard and a Living Room in my code. I can remember that. I can also remember that the Sunroom is the Blue Room. How many of these little translations do I want to do in my own house?
+
+</Depth>
+
+The AI agent I asked to plan the rename figured we could save about 90% of the work by changing just the display names.
+
+I wanted the names I type in my automations to match too. And we might as well straighten out the TV Room while we were in there.
+
+<Depth min={2}>
+
+Two room names and a little housekeeping got me to 304 entity IDs.
+
+</Depth>
+
+<Depth min={3}>
+
+<RoomRenameTouchChart />
+
+Only 135 were enabled. Three wall switches accounted for 133 of the disabled ones. You learn an awful lot about the available configuration options for a light switch when you agree to rename all of them.
+
+## The big button on the wall
+
+</Depth>
+
+<Depth min={2}>
+
+The agent made a list of the old and new names side by side so I could check them before anything changed. We could use the same list in reverse to undo the renames.
+
+</Depth>
+
+<Depth min={4}>
+
+```text
+OLD ID                                   NEW ID                                    HOW
+light.living_room_lights                 light.piano_room_lights                   yaml-name+registry
+input_boolean.living_room_relax          input_boolean.piano_room_relax            yaml-key
+fan.sunroom_ceiling_fan                  fan.blue_room_ceiling_fan                 registry
+button.sunroom_scene_controller_ping_2   button.blue_room_scene_controller_ping    registry
+scene.sunroom_relax                      scene.blue_room_relax                     yaml-name+registry
+```
+
+Fifty-three of the old Sunroom IDs ended in `_2`. A controller had been added back to the network and the deleted entries were still sitting on the good names. We dropped the suffix wherever we could.
+
+</Depth>
+
+<Depth min={3}>
+
+The big button on the wall runs a little bit of code that asks Home Assistant for a list of all the lights in the Living Room. Rename the room out from under it and Home Assistant can quite happily hand back an empty list.
+
+The button would still work. All zero of the lights would come on.
+
+We caught that one in the plan and changed the lookup to use the room's ID.
+
+</Depth>
+
+<Depth min={4}>
+
+Getting the ID I wanted meant creating a new area and moving everything over.
+
+<RoomRenameAreaIdDiagram />
+
+</Depth>
+
+<Depth min={5}>
+
+There's one old name in the middle of this change that I left alone on purpose.
+
+```diff
+-    - name: Living Room Lights
++    - name: Piano Room Lights
+       unique_id: living_room_master_light
+       state: >-
+-        {{ expand(area_entities('Living Room') | select('match','^light\.') | reject('eq','light.living_room_lights') | ...
++        {{ expand(area_entities('piano_room') | select('match','^light\.') | reject('eq','light.piano_room_lights') | ...
+```
+
+See `unique_id: living_room_master_light`? That's how Home Assistant recognizes the light when it reads the template again. Change it and I get a brand-new light that doesn't know I already gave my voice assistant permission to control it.
+
+I type `light.piano_room_lights`. Home Assistant reads `living_room_master_light`. As far as I'm concerned that second one can say `living_room` until I sell the house.
+
+</Depth>
+
+<Depth min={3}>
+
+## Permission to start
+
+At 12:10 AM on a Saturday I typed "Approve, start."
+
+</Depth>
+
+<Depth min={4}>
+
+<RoomRenameRunChart />
+
+The backup worked. The very next step failed. We were trying to copy a reference to a temperature sensor that no longer existed. The agent left that field out and tried again.
+
+</Depth>
+
+In seven minutes we moved 22 devices, renamed 300 entities and recreated four switches that got their names from YAML.<Note id="2" />
+
+<Depth min={3}>
+
+Those four lost their on/off state once. At 12:17 the checks had passed. It was after midnight. Those checks didn't include anybody walking into the Piano Room and pressing the button.
+
+</Depth>
+
+We had three different IDs for the TV Room Soundbar. We'd just made sure all three said `tv_room`.
+
+The soundbar's in the Blue Room.
+
+<Depth min={2}>
+
+When somebody rings the doorbell and I'm watching TV, an automation puts the camera feed up on the big TV and tries to lower the volume. You can see how I'd have picked `tv_room_soundbar` for that job. If it was on, the house was trying to quiet down a completely different room.
+
+</Depth>
+
+<Depth max={1}>
+
+So when the doorbell rang, the house could try to turn the volume down in the wrong room.
+
+</Depth>
+
+Later that day we fixed all three IDs and took the soundbar out of the doorbell automation. The soundbar itself stayed right where it was.
+
+<Depth min={5}>
+
+## What I let Google turn off
+
+The next day I went through the roughly 270 things I'd given Google permission to control. Six were relays that have to stay on to keep my smart bulbs powered. I'd like "turn off everything in the kitchen" to leave me with lights I can turn back on.
+
+<RoomRenameVoiceChart />
+
+We got the list down to 55. I added back the fans and bathroom lights, then ten scripts for launching things on the TV. Seventy-three. I still had to rename the speakers in Google Home and try it on a Mini.
+
+</Depth>
+
+<Depth min={3}>
+
+## How much time did I save?
+
+I wrote a while back about the [custom Chrome themes](/writing/the-tasks-ai-makes-worth-doing/) I've been making for myself for fifteen years. AI helped me do a much better job of something I was going to do anyway.
+
+</Depth>
+
+<PullQuote>
+  Before AI, I probably wouldn't have even changed the room names.
+</PullQuote>
+
+<Depth min={2}>
+
+I could add up how long it would've taken me to change 304 IDs by hand and tell you I got all that time back. I didn't. I spent more time on this with AI than I ever would've without it.
+
+</Depth>
+
+I kept the old names as voice aliases. Just in case I feel like calling it the living room.
+
+<Depth min={4}>
+
+Would I do it differently?
+
+No. I would plan first again. The census, the written mapping and the backup all existed before the first write, and that is the only reason the doing took seven minutes. Skip the plan and the 304 turns into a trail of leftovers I find one dead button at a time. Next room, same order- plan, read the table, then say go.
+
+</Depth>
+
+<Footnotes
+  notes={[
+    {
+      id: '1',
+      body: "The ring uses the highest hourly chance of rain for this hour and the next three. Light blue starts at 50%. My weather station gets the last word on rain and lightning. A strike within ten miles in the last fifteen minutes wins.",
+    },
+    {
+      id: '2',
+      body: "The clock starts at my approval. The agent had already checked six YAML files, three dashboards, Adaptive Lighting and three light groups for the old names.",
+    },
+  ]}
+/>

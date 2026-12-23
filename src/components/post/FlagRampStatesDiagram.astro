@@ -1,0 +1,15 @@
+---
+import Chart from './Chart.astro';
+import lightSvg from '../../assets/diagrams/flag-ramp-states-light.svg?raw';
+import darkSvg from '../../assets/diagrams/flag-ramp-states-dark.svg?raw';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  maxWidth={420}
+  title="Four rungs, three ways out"
+  caption="The main rollback rule is shown here. The script also checks for early trouble and failed links."
+>
+  A state machine. The ramp launches from staff-only at zero percent to staff at 25 percent, then 50 percent, then on, then done. After launch the script must observe at least 20 guest submissions per step, waiting at least six hours at 25 and 50 percent and 24 hours at full traffic. From the three measured steps, a no-view rate above 30 percent on 20 or more submits moves the switch back to staff at zero and ends the run as rolled back. From any step, if the live config differs from what the bot last wrote, or a pause file exists, the run ends as paused by human. Rolled back, paused and done are all terminal until a human resets the bot.
+</Chart>

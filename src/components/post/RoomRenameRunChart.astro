@@ -1,0 +1,14 @@
+---
+import lightSvg from '../../assets/diagrams/room-rename-run-light.svg?raw';
+import darkSvg from '../../assets/diagrams/room-rename-run-dark.svg?raw';
+import Chart from './Chart.astro';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  title="Approve at 12:10, logged at 12:17"
+  caption="The thick bar includes both attempts, starting just after midnight on Saturday."
+>
+  Timeline from 12:10 to 12:17 AM. At 12:10 I type "Approve, start" and a 1.5 GB backup is taken first. Around 12:13 the first run fails with invalid_info because the old areas linked a temperature sensor that no longer exists. The agent drops that field and reruns: 22 devices updated and 300 entity IDs renamed. Around 12:16 the dashboards are saved and the checks pass. At 12:17 the log line lands.
+</Chart>

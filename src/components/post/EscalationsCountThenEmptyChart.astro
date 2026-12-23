@@ -1,0 +1,15 @@
+---
+import lightSvg from '../../assets/diagrams/escalations-count-then-empty-light.svg?raw';
+import darkSvg from '../../assets/diagrams/escalations-count-then-empty-dark.svg?raw';
+import Chart from './Chart.astro';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  title="A count, then an empty page"
+  caption="Each B is the back of a photo. Each A is a front. Counts are rounded."
+  maxWidth={440}
+>
+  Four steps. The page loads and shows a count of about a thousand memories. The family list comes back newest first with photo backs included, and the owner's newest hundred or so scans are all backs, so page one is full upstream. The client drops backs from each page, so page one renders empty, while every call returned 200. The fix asks for fronts only, and page one fills with photos.
+</Chart>

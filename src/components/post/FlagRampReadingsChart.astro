@@ -1,0 +1,14 @@
+---
+import Chart from './Chart.astro';
+import lightSvg from '../../assets/diagrams/flag-ramp-readings-light.svg?raw';
+import darkSvg from '../../assets/diagrams/flag-ramp-readings-dark.svg?raw';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  title="Twenty-eight hours, and one hour over the line"
+  caption="Each dot shows the percentage of guests with no recorded view after ten minutes. Hollow dots cover 10 to 19 guests, when only the 50% early stop applied. Readings with fewer than ten guests are omitted."
+>
+  A line chart of the hourly no-view rate across the first run, from hour 0 to hour 28, with a dashed limit at 30 percent. The staff 25 step runs hours 0 to 7 and peaks near 21 percent. The staff 50 step runs hours 7 to 14 and ends at 17.1 percent. The on step runs hours 14 to 28. It starts around 20 percent, touches exactly 30.0 percent at hour 25 on 40 submits, reads 29.7 percent at hour 27 on 64, and crosses at hour 28 with 25 of 80 guests, 31.2 percent, which triggers the rollback.
+</Chart>

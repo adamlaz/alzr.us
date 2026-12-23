@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="276" viewBox="0 0 420 276">
+<g font-family="'Inter Variable', system-ui, sans-serif" font-size="15" fill="#eceae4">
+
+<text x="0" y="20" font-size="15.5" font-weight="600">Biggest camera jolt, pixels per frame</text>
+<text x="0" y="40" font-size="14" fill="#b9b7b1">Before</text>
+<rect x="0" y="48" width="300" height="18" rx="3" fill="#5c5c64"/>
+<text x="308" y="62" font-size="14.5" font-weight="600" font-family="'Geist Mono Variable', ui-monospace, monospace">6.1</text>
+<text x="0" y="84" font-size="14" fill="#b9b7b1">After</text>
+<rect x="0" y="92" width="14.8" height="18" rx="3" fill="#8fa1ef"/>
+<text x="22.8" y="106" font-size="14.5" font-weight="600" font-family="'Geist Mono Variable', ui-monospace, monospace">0.3</text>
+<text x="0" y="160" font-size="15.5" font-weight="600">Frames with a stretched, blurry map</text>
+<text x="0" y="180" font-size="14" fill="#b9b7b1">Before</text>
+<rect x="0" y="188" width="204" height="18" rx="3" fill="#5c5c64"/>
+<text x="212" y="202" font-size="14.5" font-weight="600" font-family="'Geist Mono Variable', ui-monospace, monospace">3,648 of 5,365</text>
+<text x="0" y="224" font-size="14" fill="#b9b7b1">After</text>
+<rect x="0" y="232" width="2" height="18" rx="3" fill="#8fa1ef"/>
+<text x="10" y="246" font-size="14.5" font-weight="600" font-family="'Geist Mono Variable', ui-monospace, monospace">1 of 5,402</text>
+</g>
+</svg>

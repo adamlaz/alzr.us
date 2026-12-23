@@ -1,0 +1,15 @@
+---
+import Chart from './Chart.astro';
+import lightSvg from '../../assets/diagrams/flag-ramp-gap-light.svg?raw';
+import darkSvg from '../../assets/diagrams/flag-ramp-gap-dark.svg?raw';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  maxWidth={420}
+  title="What the bot believes, and what is true"
+  caption="With the switch set to on, every guest gets the new sign-in. The percentage only matters during a partial rollout."
+>
+  Two boxes that do not match. The bot's state file says paused by human, last written staff at 25. The live switch is on for everyone. The 50 percent setting is ignored. There is no command to tell the script that a person finished the rollout.
+</Chart>

@@ -1,0 +1,274 @@
+---
+title: "There's always money in the banana stand"
+date: 2026-08-26
+description: "I have no interest in running a web design agency again. I did spend three days building a roofing website for fun."
+draft: false
+ogTreatment: default
+pullQuote: "Ask me for my number up front and I've got to decide whether I want to talk to a roofer."
+tags: ['ai-augmented-engineering', 'codex', 'claude-code', 'web', 'three-js']
+depth: true
+---
+
+import Depth from '../../components/post/Depth.astro';
+import BeforeAfter from '../../components/post/BeforeAfter.astro';
+import Note from '../../components/post/Note.astro';
+import Figure from '../../components/post/Figure.astro';
+import RooferEstimateDiagram from '../../components/post/RooferEstimateDiagram.astro';
+import PullQuote from '../../components/post/PullQuote.astro';
+import Video from '../../components/post/Video.astro';
+import Footnotes from '../../components/post/Footnotes.astro';
+
+In August I patched up a friend's WordPress site. Here's how I followed up by text four months later.
+
+> I want to give you the best roofing website that has ever existed.
+
+I was probably supposed to be doing laundry.
+
+<Depth max={1}>
+
+He runs Impact Roof Innovations here in St. Pete. I'd been playing with an AI design tool and picked his website to see what it could do.
+
+</Depth>
+
+<Depth min={2}>
+
+He runs [Impact Roof Innovations](https://impact-roof-site.vercel.app/) here in St. Pete. I was messing around with Google's design tool, Stitch, and figured I'd see what it could do with his site.
+
+</Depth>
+
+<Depth min={3}>
+
+I'd used Stitch a few months earlier. What I really wanted to try this time was getting from a design I liked to a site I could maintain in Astro. I've spent an awful lot of my life trying to get a website to look like the pretty comp somebody designed and still load in a reasonable amount of time.
+
+That first night Claude Code got me far enough that adding a page for another town he serves took one Markdown file. I could've gone to bed. The slot machine of AI development is too great.
+
+</Depth>
+
+<Depth min={4}>
+
+The old site had 14 URLs altogether. No About page, nothing for the individual towns and no page you could send somebody to who was thinking about a metal roof. The preview has a page for each of 14 service areas and four for the different materials.
+
+Stitch had also written some lovely things his customers had to say about him. I threw those out. The site won't build in live mode while there are still claims in the copy we need him to confirm.
+
+</Depth>
+
+<Depth min={5}>
+
+In one mobile test in August, the big picture at the top of the old home page took 16.4 seconds to show up. A JavaScript slideshow was involved. I haven't run that same test on the new site yet.
+
+His drone shots were mostly of one job. We used a Gemini image model, Nano Banana Pro, for the color grade. For the really wide headers we had it extend the yard past the edges of the frame, then pasted the original photo back over the middle. I didn't want the model improving his roofing work.
+
+</Depth>
+
+I've been building websites for money since I was 13. I've barely watched *Arrested Development*, but I've always figured I could go back to the banana stand. Somebody always needs a website.
+
+<Depth min={2}>
+
+In high school I built sites for musicians, hand-coded the sites for our baseball and lacrosse teams and ran a Flash shop.
+
+</Depth>
+
+<Depth min={3}>
+
+Years later I was in the business of setting up small businesses. We'd do the logo, cards, website, marketing, sales pipeline, pretty much whatever they needed. We'd charge whatever we could get them to pay us monthly, often with some phantom equity or a share of the revenue if things went well.
+
+That's a hell of a lot of work to do up front for very little money. For a long time the limit on how many clients we could take was how many sites I could finish. We eventually figured out how to scale it. The other services made money. The websites were still a grind.
+
+And here I was, years later, texting a buddy about doing a deal where I'd make money if he did. He's had a hard time getting good help with the site and his ads. I'd like to do right by him.
+
+## You just got off the phone
+
+</Depth>
+
+My friend's got a calling campaign starting up in the new year. If a roofer called me, I'd Google him. On his current site the first thing I'd see is an invitation to call him.
+
+<Depth min={2}>
+
+<BeforeAfter
+  beforeSrc="/images/writing/rebuilding-a-roofers-website/roofer-before-home.webp"
+  afterSrc="/images/writing/rebuilding-a-roofers-website/roofer-after-home.webp"
+  beforeAlt="The old WordPress home page shows a large blue and white logo with a hammer and three shingles next to an invitation to call for a free roofing consultation. The license number and phone number are blurred."
+  afterAlt="The new home page hero: a pale grid background, the headline See your roof. Know your options., an address field and a yellow See my price range button on the left, and on the right an aerial photo of a house with its roof outlined in yellow and a county credit line."
+  beforeLabel="Old site"
+  afterLabel="New site"
+  width={1312}
+  height={478}
+  caption="The live WordPress site after my August fixes and the new Astro preview. I blurred the phone number and license on the old site."
+/>
+
+</Depth>
+
+On [the preview I sent him](https://impact-roof-site.vercel.app/), you can put in your address and compare ballpark prices for several kinds of roof.<Note id="1" />
+
+<Depth min={2}>
+
+I used to help property managers put jobs out for bid. We'd pull everything we could find in the public records so contractors could price the work. I had a pretty good idea where to look for the outline of a house in St. Pete.
+
+Somebody at the county had already drawn it.
+
+<Figure
+  src="/images/writing/rebuilding-a-roofers-website/roofer-estimate-outline.webp"
+  alt="The home page's example roof card. A county aerial photo of a house with its roof outlined in a yellow polygon, a caption crediting Pinellas County 2024, and four material tabs below: Shingle, Metal, Tile and Flat."
+  width={713}
+  height={514}
+  caption="The example roof on the home page. Yellow is the merged county footprint. The tabs switch the material, and the price panel under them is cropped out because those rates are placeholders."
+/>
+
+</Depth>
+
+<Depth min={3}>
+
+Pinellas and Hillsborough counties publish building footprints. We lay the outline over an aerial photo so you can tell us if we've got the wrong house. You can redraw it if we missed part of your roof.
+
+</Depth>
+
+<Depth min={4}>
+
+For a 1,500-square-foot footprint with a 4-in-12 pitch we get about 1,580 square feet of roof. With the **placeholder rates** in the preview, that's $7,900 to $14,300 for architectural shingles or $15,800 to $39,600 for standing seam metal. My friend still has to set his prices.
+
+</Depth>
+
+<Depth min={5}>
+
+<RooferEstimateDiagram />
+
+The outline gives us the area the roof covers if you're looking straight down at it. For every 12 feet across, a 4-in-12 roof rises four feet. The sloped length is about 12.65 feet. Multiply the footprint by 12.65/12 and you've got the rough area we're pricing. When we can't get a footprint you can put the size in yourself.
+
+</Depth>
+
+<PullQuote>
+  Want me to text you a copy?
+</PullQuote>
+
+Ask me for my number up front and I've got to decide whether I want to talk to a roofer. Ask me when I'm flipping back and forth between shingles and metal on a picture of my own house and all I've got to decide is whether I want to keep the numbers.
+
+<Depth min={2}>
+
+The whole job of the website is to get people to contact him. After years of working on conversion rates in e-commerce I'm pretty particular about *when* to ask.
+
+</Depth>
+
+<Depth min={3}>
+
+The button says "Text or email my estimate." Until we hook up delivery you can copy the link or send it from your own phone. It carries the size, pitch and material. We leave the address out.
+
+## A roof you can take apart
+
+I switched to GPT-6.3 Astra in Codex for the estimator and the 3D work. It was hilariously good at the 3D. I asked for a metal roof I could take apart.
+
+<Video
+  src="/video/writing/rebuilding-a-roofers-website/roofer-layers.mp4"
+  poster="/images/writing/rebuilding-a-roofers-website/roofer-layers-poster.webp"
+  alt="Screen recording of the All layers mode. An assembled standing seam metal roof section expands as the separation slider moves from Assembled to Exploded, splitting into five numbered layers: metal panels, clips, a blue underlayment, plywood deck and rafters. The model then rotates."
+  caption="The five layers of the standing seam metal model. Silent, about 11 seconds."
+  width={756}
+  height={510}
+  loop
+/>
+
+</Depth>
+
+<Depth min={4}>
+
+That still left me wondering how you screw one to a house without a bunch of screws sticking out of it.
+
+<Video
+  src="/video/writing/rebuilding-a-roofers-website/roofer-install.mp4"
+  poster="/images/writing/rebuilding-a-roofers-website/roofer-install-poster.webp"
+  alt="Screen recording of the Installation mode on the standing seam metal page. A flat metal panel settles onto a plywood deck, a clip hooks onto its edge, a screw spins down through the clip, and the next panel snaps over the seam, while the step counter moves from 1 of 4 to 4 of 4."
+  caption="The same model in installation mode. Watch the clip on the edge of the panel. Silent, about 13 seconds."
+  width={756}
+  height={564}
+  loop
+/>
+
+Scrub back to the third step. The screw goes through a folded clip into the wood. The next panel snaps over it.
+
+</Depth>
+
+<Depth min={5}>
+
+In an early version the screw heads stuck up through the finished roof. The agent caught that in a close-up, changed the fold and added a cutaway.
+
+<Figure
+  src="/images/writing/rebuilding-a-roofers-website/roofer-metal-cutaway.webp"
+  alt="Cutaway view of the metal model at step three. A slice through the roof shows a folded metal clip and a standing seam on top, a chrome screw driven through the clip into the layered plywood deck, with its threaded tip visible below, and rafters underneath."
+  width={816}
+  height={584}
+  caption="Step three with the cutaway turned on. The next panel covers the screw head."
+/>
+
+The whole scene runs off one clock. Give me a time and I can tell you how far into the plywood the screw is and which way the head is facing.
+
+```ts
+const start = 2 + i * 0.5,
+  drive = ease(t, start + 0.08, start + 0.415);
+s.visible = t >= start;
+s.position.y = 0.03 + 0.73 * (1 - drive);
+s.rotation.y = drive * 12 * pi;
+```
+
+Drag backward and it unscrews itself.
+
+</Depth>
+
+<Depth min={3}>
+
+There are four models in the preview now, right down to the little nozzle that puts the foam on for concrete tile. Before any of it goes live I'd like the guy who actually puts roofs on houses to check my work.
+
+## A little work for the hammer
+
+</Depth>
+
+My friend texted back "This is epic!" He's been on vacation. We haven't talked it through yet.
+
+I do hope he tries the weather dial.<Note id="2" />
+
+<Depth min={2}>
+
+I loved building websites in Flash. Back when the web was square tables you could break all the rules and make just about anything move. It always bummed me out that the little flourishes were usually the first thing we'd run out of time for.
+
+AI can do an awful lot of what I used to get paid for. I think it's great. I get to act on the impulses I've always had.
+
+</Depth>
+
+<Depth min={3}>
+
+I was talking to the AI about how much wind the different kinds of roofs could handle when I got the idea. You can start with the wind in St. Pete right now and turn it up.
+
+<Figure
+  src="/images/writing/rebuilding-a-roofers-website/roofer-weather-panel.webp"
+  alt="The weather mode panel on the preview site. A wind dial points to 165 miles per hour, labeled Category 5, gusting 200, with the note that this is past the rating of shingle, tile and metal. Preset buttons read St. Pete now, Tropical storm, Cat 3 and Cat 5, with Cat 5 selected."
+  width={684}
+  height={636}
+  caption="The weather dial in the preview, turned up to 165 mph."
+/>
+
+He's got the company logo on trucks, shirts and yard signs. I wanted to leave it exactly the way it was, only give the little hammer a job.
+
+</Depth>
+
+<Depth min={4}>
+
+We traced the printed logo and animated the pieces. In the first pass I couldn't see the hammer move. We'd put a white handle on a white header.
+
+</Depth>
+
+On your first visit the hammer in his logo nails down three shingles. Turn the dial up to Category 5 and two of them blow off. Turn it all the way back down and they're still gone.
+
+Hit Repair.
+
+Two whacks. It leaves the good shingle alone.
+
+<Footnotes
+  notes={[
+    {
+      id: '1',
+      body: "The prices are placeholders. The preview uses sample rates from a <a href=\"https://www.roofingcontractortampa.net/guides/tampa-roof-replacement-cost/\">Tampa cost guide</a> and rounds the range outward to the nearest $100.",
+    },
+    {
+      id: '2',
+      body: "Weather only loads when you ask for it. You can still call, text or work on an estimate in the middle of a hurricane on the page.",
+    },
+  ]}
+/>

@@ -1,0 +1,14 @@
+---
+import lightSvg from '../../assets/diagrams/tiny-tampa-jolt-light.svg?raw';
+import darkSvg from '../../assets/diagrams/tiny-tampa-jolt-dark.svg?raw';
+import Chart from './Chart.astro';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  title="Same 90 seconds of TV mode, before and after"
+  caption="Replayed on a Mac, not the TV. Figures are the agent's before-and-after measurements."
+>
+  Two paired bars. Biggest camera jolt per frame fell from 6.1 pixels to 0.3. Frames with a stretched, blurry map fell from 3,648 of 5,365 to 1 of 5,402.
+</Chart>

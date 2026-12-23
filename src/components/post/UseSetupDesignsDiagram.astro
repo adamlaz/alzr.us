@@ -1,0 +1,15 @@
+---
+import lightSvg from '../../assets/diagrams/use-setup-designs-light.svg?raw';
+import darkSvg from '../../assets/diagrams/use-setup-designs-dark.svg?raw';
+import Chart from './Chart.astro';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  maxWidth={520}
+  title="Same task board, two designs, one difference: who is looking"
+  caption="The dashed box is the problem. In the job I killed, the change lands where nobody is watching."
+>
+  Two columns compare the designs. A job on my Mac: a Wednesday job with no one in the room acts, it changes every linked task sitting in In QA, and whoever finds it afterward sees it. A skill in the person's session: the person acts when they run it, it changes only tasks they own and only with evidence, and the same person sees each move as a receipt.
+</Chart>

@@ -1,0 +1,15 @@
+---
+import Chart from './Chart.astro';
+import lightSvg from '../../assets/diagrams/flag-ramp-blindspot-light.svg?raw';
+import darkSvg from '../../assets/diagrams/flag-ramp-blindspot-dark.svg?raw';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  maxWidth={420}
+  title="The watch counted everything but the thing that broke"
+  caption="The November outage as the hourly watch saw it. A solid square is a signal it counted; the dashed one is the one it did not."
+>
+  A three-row table. Membership writes were watched and stayed quiet. Server errors were watched and stayed quiet. Share views were not watched, and fell about 95 percent for about 41 hours.
+</Chart>

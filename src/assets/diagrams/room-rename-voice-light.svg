@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="304" viewBox="0 0 420 304">
+<g font-family="'Inter Variable', system-ui, sans-serif" font-size="15" fill="#1c1d24">
+<text x="0" y="18" font-size="15" font-weight="600">Before</text>
+<rect x="0" y="34" width="250" height="16" rx="3" fill="#8a8a90" stroke-width="1.8"/>
+<text x="258" y="47" font-size="15" font-weight="600" fill="#1c1d24" font-family="'Geist Mono Variable', ui-monospace, monospace">about 270</text>
+<text x="0" y="70" font-size="13.5" fill="#55565f">dozens nobody says aloud, stale old names</text>
+<text x="0" y="92" font-size="15" font-weight="600">First pass</text>
+<rect x="0" y="108" width="50.9" height="16" rx="3" fill="none" stroke="#1c1d24" stroke-width="1.8"/>
+<text x="58.9" y="121" font-size="15" font-weight="600" fill="#1c1d24" font-family="'Geist Mono Variable', ui-monospace, monospace">55</text>
+<text x="0" y="144" font-size="13.5" fill="#55565f">213 removed</text>
+<text x="0" y="166" font-size="15" font-weight="600">Fans and bathroom lights added</text>
+<rect x="0" y="182" width="58.3" height="16" rx="3" fill="none" stroke="#1c1d24" stroke-width="1.8"/>
+<text x="66.3" y="195" font-size="15" font-weight="600" fill="#1c1d24" font-family="'Geist Mono Variable', ui-monospace, monospace">63</text>
+
+<text x="0" y="240" font-size="15" font-weight="600">Ten TV launcher scripts added</text>
+<rect x="0" y="256" width="67.6" height="16" rx="3" fill="#2f3eb0" stroke-width="1.8"/>
+<text x="75.6" y="269" font-size="15" font-weight="600" fill="#2f3eb0" font-family="'Geist Mono Variable', ui-monospace, monospace">73</text>
+<text x="0" y="292" font-size="13.5" fill="#55565f">22 spoken aliases on top</text>
+</g>
+</svg>

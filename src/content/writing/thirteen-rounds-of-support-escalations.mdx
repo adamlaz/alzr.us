@@ -1,0 +1,227 @@
+---
+title: "Who else is having this problem?"
+date: 2026-10-28
+description: "A family's photos were all there. So was the clue we needed, in the split second before the page went blank."
+draft: false
+ogTreatment: default
+pullQuote: "I can beat every date I give Support and they're still waiting on me to do something they could've done while they had the customer on the phone."
+tags:
+  - ai-agents
+  - customer-support
+  - product-engineering
+  - data-quality
+depth: true
+---
+
+import Depth from '../../components/post/Depth.astro';
+import EscalationsCountThenEmptyChart from '../../components/post/EscalationsCountThenEmptyChart.astro';
+import Note from '../../components/post/Note.astro';
+import EscalationsModesDiagram from '../../components/post/EscalationsModesDiagram.astro';
+import PullQuote from '../../components/post/PullQuote.astro';
+import EscalationsRoundsChart from '../../components/post/EscalationsRoundsChart.astro';
+import Footnotes from '../../components/post/Footnotes.astro';
+
+*Updated through December 13.*
+
+A woman told us she'd see a count of about a thousand memories in her family's library for a split second. Then the number would disappear and she'd be looking at an empty page.
+
+<Depth min={2}>
+
+On October 28 I took over for a teammate on leave. The tickets Support escalated to engineering came to me. I'd spent enough time in customer success to know how little help it would be to send this one back with "all the files are there."
+
+All the files were there.
+
+</Depth>
+
+<Depth min={3}>
+
+The Claude Code agent working on her ticket checked her membership, made sure she belonged to the right family and looked at the requests for the family's pictures. Every one came back with an HTTP 200. It wanted a trace from her browser.
+
+That split second was a pretty good clue. We put the count on the screen while we wait for the first page of photos to load.
+
+</Depth>
+
+The first page had about a hundred scans on it. Every one was the back of a photograph.
+
+We digitize both sides. If somebody wrote the names of the people in a picture on the back, you'd probably like to keep that. You probably don't want to scroll through a hundred backs to get to the first picture.
+
+<Depth min={3}>
+
+<EscalationsCountThenEmptyChart />
+
+</Depth>
+
+The website was hiding the backs *after* we'd picked the first page. We'd sent her a full page and hidden every single thing on it.
+
+We changed one parameter on the request to ask for fronts. Everybody got the fix the next time they loaded the site.<Note id="1" />
+
+<Depth min={4}>
+
+The order mattered. The website asked for the newest files first. Imagine testing with a family whose most recent order was a box of videos. You could open the library all day and never see the problem.
+
+I changed the instructions I give the agents. Pass along the member's description of the screen word for word. Recreate the first page in SQL, in the same order the website requests it. Then apply the same filters the app does. Tell me what the person saw.
+
+</Depth>
+
+<Depth min={2}>
+
+## The rest of the queue
+
+I run engineering at a consumer product that helps families preserve their memories. Nobody asked me to work the queue myself. I wanted to see which of these problems we could give Support the tools to fix on the spot.
+
+</Depth>
+
+<Depth min={3}>
+
+By November 9 I owed them about 40 answers. All of them were past the 72 hours we'd promised in the reply to the customer.
+
+For the volume of orders we handle it was a manageable number of tickets. The issues were familiar, too. Five problems accounted for about nine in ten tickets in that first batch.
+
+</Depth>
+
+<Depth min={4}>
+
+<EscalationsModesDiagram />
+
+The agents did the initial digging without changing anything. They'd come back with a list of decisions for me. I kept billing and account merges. They could spend the night on a batch of restores if the dry run checked out and they had a file we could use to undo it. Only Support talked to customers.
+
+</Depth>
+
+I spent five weeks working through 13 batches of escalations with AI agents. Once we'd figured out what went wrong with one order, I could ask them to go find every other order with the same problem.
+
+<Depth min={2}>
+
+## Every hour on the hour
+
+We had families who could see a whole order on the website and almost nothing in the app. To fix one of those by hand we had to find the files that went with the order and connect them to the right account. We ran software to do that every hour.
+
+</Depth>
+
+<Depth min={3}>
+
+One night we traced several of the tickets to a single internal record we use as a placeholder for reorders. Our matching software had given that record a claim on nearly every folder in the archive.
+
+As far as the hourly job could tell, two different people had a claim on a family's pictures. It did exactly what I wanted it to do in that situation. It left the files alone.
+
+</Depth>
+
+<Depth min={4}>
+
+On December 9 an agent came back with the tickets it could trace to that placeholder, thousands more folders with the same conflict and a question.
+
+<PullQuote>
+  "How far should I take it tonight?"
+</PullQuote>
+
+I gave it the go-ahead to run back through the archive if the numbers from the dry run checked out.
+
+</Depth>
+
+<Depth min={2} max={2}>
+
+An internal placeholder for reorders looked like a second owner on thousands of folders. The job wouldn't give one person's pictures to someone else.
+
+</Depth>
+
+<Depth min={2}>
+
+We taught the job to ignore the placeholder. If every order in a folder named the same member, that member could have the files. Two actual people with a claim? Leave it for review.
+
+</Depth>
+
+<Depth min={5}>
+
+Even if it looked like somebody had set up a second account, I didn't want an agent deciding that two people were the same person. We fixed the upload path too, so new files wouldn't land on the placeholder.
+
+We linked about 13,000 older order folders to their members. About 30,000 files moved off the placeholder and onto the accounts named on the orders. Another batch moved about 50,000 more.
+
+</Depth>
+
+<Depth min={2}>
+
+By the next day about 450,000 files that had no owner had one. That's files. One order can contain thousands.
+
+## What I owed Support
+
+Put me back in my old job in customer success. You've fixed 450,000 files. Great. I've got a customer waiting for me to call back. Did we fix *their* order?
+
+</Depth>
+
+<Depth min={3}>
+
+At one point I caught a draft asking Support to start dropping cases into a Slack thread. I wrote back to the agent.
+
+> "They should just be escalated Gorgias tickets and we'll handle them as needed."
+
+The person who escalated the ticket already knew where to look for my answer. I wanted them to open it and see what we'd restored, where the member could see it, whether we'd touched billing and what I needed them to do next.
+
+</Depth>
+
+<Depth min={5}>
+
+My first attempts at having an agent write the notes read like somebody had filled out a form. On November 13 I sent one back.
+
+> "make them more as if I wrote them myself. They are too AI slop right now."
+
+The person reading the note knows me. Start with their name and the result. Put the numbers in bold so they're easy to find. If I need them to do something, tell them what it is.
+
+</Depth>
+
+<Depth max={1}>
+
+I used to work in customer success. Most of the time I wanted engineering to give me a way to fix the problem myself.
+
+</Depth>
+
+The next best thing, if you're the one who has to call a customer back, is knowing when you'll have an answer.
+
+I started giving Support a date for each batch. By then I'd have a fix or tell them what was still outstanding and when they'd hear from me again. From the seventh batch on we met every deadline.<Note id="2" />
+
+<Depth min={4}>
+
+<EscalationsRoundsChart />
+
+Five of those seven batches went back to Support early.
+
+</Depth>
+
+<Depth min={3}>
+
+Sometimes an old order looks empty because the originals are in cold storage. We've got the files. We know the member paid us. We know which account they belong to. A batch of restores costs us about $10 to $30.
+
+</Depth>
+
+<Depth min={5}>
+
+On December 13 I picked two accounts and asked the agents to get the view in our admin app and the Support sidebar right on those two. One was a member's account with files still in cold storage and different emails across merged accounts. The other was mine. Mine had possible duplicates.
+
+Getting those two examples right meant changing what we showed for duplicate copies in cold storage for everybody.
+
+</Depth>
+
+<Depth max={2}>
+
+Take an old order whose files are in cold storage. If we know who paid for it and who owns the files, I'd like Support to be able to hit Restore.
+
+</Depth>
+
+<Depth min={3}>
+
+I'd like Support to be able to hit Restore while they've still got the customer on the phone. If two people have a claim on the files the button ought to tell them why it won't run.
+
+</Depth>
+
+I still owe them the button.
+
+<Footnotes
+  notes={[
+    {
+      id: '1',
+      body: "We kept the scans of the backs. The change was to the request for the library grid.",
+    },
+    {
+      id: '2',
+      body: "I counted the day Support got an answer. In round 13, for example, we could give Support the date of a scheduled deletion. The deletion itself was still weeks away.",
+    },
+  ]}
+/>

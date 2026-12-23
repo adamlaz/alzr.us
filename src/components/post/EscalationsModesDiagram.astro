@@ -1,0 +1,14 @@
+---
+import lightSvg from '../../assets/diagrams/escalations-modes-light.svg?raw';
+import darkSvg from '../../assets/diagrams/escalations-modes-dark.svg?raw';
+import Diagram from './Diagram.astro';
+---
+
+<Diagram
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  maxWidth={520}
+  caption="Five examples from the 13 rounds. Each starts with what a member or someone in Support could see."
+>
+  Five rows. Original stuck in cold storage: the member has an active membership and an empty library. We restored the originals in batches. File with no owner: the order looks full on the website and thin in the app, and about 450,000 ownerless files got an owner. File on the wrong owner: the member sees other people's files or an empty order, and the hourly relink now skips the catch-all record. Email the tools cannot match: support lookup comes up empty, and the lookup now matches more kinds of sign-in. Family list that renders empty: a count and then nothing, and the list now asks for fronts for every family.
+</Diagram>

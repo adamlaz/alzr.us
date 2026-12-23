@@ -1,0 +1,15 @@
+---
+import lightSvg from '../../assets/diagrams/use-setup-flips-light.svg?raw';
+import darkSvg from '../../assets/diagrams/use-setup-flips-dark.svg?raw';
+import Chart from './Chart.astro';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  maxWidth={420}
+  title="The old rule fired on 4 of 7 merges on September 2 and 0 of 3 on September 4"
+  caption="Each mark is a merge that mentioned the task we were tracking that day. We tracked a different task on each date."
+>
+  Two rows of marks. On September 2, seven merges cited a task and four moved it to Done. On September 4, three merges cited a task and none moved it.
+</Chart>

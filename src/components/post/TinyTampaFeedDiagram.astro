@@ -1,0 +1,14 @@
+---
+import lightSvg from '../../assets/diagrams/tiny-tampa-feed-light.svg?raw';
+import darkSvg from '../../assets/diagrams/tiny-tampa-feed-dark.svg?raw';
+import Chart from './Chart.astro';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  title="The boat feed worked everywhere but Vercel's Virginia"
+  caption="Solid line: the feed answered. Dotted line: the connection opened and then stalled."
+>
+  Three tests of the ship feed at aisstream.io. From the agent's own machine it answered at once. From a Vercel function in Virginia the connection stalled and never answered. From a Vercel function in Frankfurt it answered every time, so the site's functions moved to Frankfurt.
+</Chart>

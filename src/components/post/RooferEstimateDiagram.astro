@@ -1,0 +1,14 @@
+---
+import lightSvg from '../../assets/diagrams/roofer-estimate-light.svg?raw';
+import darkSvg from '../../assets/diagrams/roofer-estimate-dark.svg?raw';
+import Chart from './Chart.astro';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  title="How the estimate finds your roof"
+  caption="The pipeline in the site's source. The rate bands are placeholders, so none appear here."
+>
+  Five steps down the page. One, the visitor enters an address, gets autocomplete and confirms the property on an aerial photo. Two, the county's building outline is looked up, from Pinellas or Hillsborough, near the address pin only. Three, overlapping roof sections are merged into one outline. Four, flat area is multiplied by a pitch factor, the hypotenuse of 1 and rise over 12, to get roof area. Five, a rate range for the chosen material gives the price range. If no outline is found, a roof-size slider replaces steps two to four.
+</Chart>

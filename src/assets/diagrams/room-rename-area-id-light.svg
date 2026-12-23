@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="262" viewBox="0 0 420 262">
+<g font-family="'Inter Variable', system-ui, sans-serif" font-size="15" fill="#1c1d24">
+
+<text x="0" y="16" font-size="15" font-weight="600">Rename in place</text>
+<rect x="0" y="28" width="150" height="52" rx="3" fill="none" stroke="#8a8a90" stroke-width="1.5"/>
+<text x="12" y="48" font-size="15">Living Room</text>
+<text x="12" y="68" font-size="13.5" fill="#55565f" font-family="'Geist Mono Variable', ui-monospace, monospace">id: living_room</text>
+<path d="M158 54 L202 54" fill="none" stroke="#8a8a90" stroke-width="1.5" stroke-linecap="round"/><path d="M196 50 L202 54" fill="none" stroke="#8a8a90" stroke-width="1.5" stroke-linecap="round"/><path d="M196 58 L202 54" fill="none" stroke="#8a8a90" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="210" y="28" width="200" height="52" rx="3" fill="none" stroke="#8a8a90" stroke-width="1.5"/>
+<text x="222" y="48" font-size="15">Piano Room</text>
+<text x="222" y="68" font-size="13.5" font-weight="600" font-family="'Geist Mono Variable', ui-monospace, monospace">id: living_room</text>
+<text x="0" y="104" font-size="14" fill="#55565f">The label changed. The ID did not, and it leaks into</text>
+<text x="0" y="122" font-size="14" fill="#55565f">every area-targeted automation written from now on.</text>
+<path d="M0 142 L420 142" fill="none" stroke="#e3e2de" stroke-width="1" stroke-linecap="round"/>
+<text x="0" y="168" font-size="15" font-weight="600">Recreate the area</text>
+<rect x="0" y="180" width="120" height="44" rx="3" fill="none" stroke="#8a8a90" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="12" y="199" font-size="13.5" fill="#55565f" font-family="'Geist Mono Variable', ui-monospace, monospace">living_room</text>
+<text x="12" y="216" font-size="13.5" fill="#55565f">deleted last</text>
+<path d="M128 202 L162 202" fill="none" stroke="#8a8a90" stroke-width="1.5" stroke-linecap="round"/><path d="M156 198 L162 202" fill="none" stroke="#8a8a90" stroke-width="1.5" stroke-linecap="round"/><path d="M156 206 L162 202" fill="none" stroke="#8a8a90" stroke-width="1.5" stroke-linecap="round"/>
+<text x="166" y="197" font-size="13.5" fill="#55565f">move devices</text>
+<text x="166" y="214" font-size="13.5" fill="#55565f">and overrides</text>
+<path d="M290 202 L304 202" fill="none" stroke="#8a8a90" stroke-width="1.5" stroke-linecap="round"/><path d="M298 198 L304 202" fill="none" stroke="#8a8a90" stroke-width="1.5" stroke-linecap="round"/><path d="M298 206 L304 202" fill="none" stroke="#8a8a90" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="312" y="180" width="108" height="44" rx="3" fill="#2f3eb0"/>
+<text x="322" y="199" font-size="13.5" font-weight="600" fill="#ffffff" font-family="'Geist Mono Variable', ui-monospace, monospace">piano_room</text>
+<text x="322" y="216" font-size="13.5" fill="#ffffff">new ID</text>
+<text x="0" y="252" font-size="13.5" fill="#55565f">Cost: the new area loses its picture, icon and Google Home link.</text>
+</g>
+</svg>

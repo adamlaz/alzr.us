@@ -1,0 +1,265 @@
+---
+title: "I used to make product videos for a living"
+date: 2026-12-10
+description: "I gave my first AI-edited explainer a C-. I wanted to make one every week."
+draft: false
+ogTreatment: default
+pullQuote: "I'd figured out how to make a five-minute video in my sleep. Everybody else still had to sit through it."
+tags: ['ai-augmented-engineering', 'claude-code', 'ai-audio', 'video']
+depth: true
+---
+
+import Depth from '../../components/post/Depth.astro';
+import Note from '../../components/post/Note.astro';
+import Video from '../../components/post/Video.astro';
+import Audio from '../../components/post/Audio.astro';
+import ReelGridBars from '../../components/post/ReelGridBars.astro';
+import ReelGridDrop from '../../components/post/ReelGridDrop.astro';
+import ReelGridFiddle from '../../components/post/ReelGridFiddle.astro';
+import PullQuote from '../../components/post/PullQuote.astro';
+import ReelGridSlackMock from '../../components/post/ReelGridSlackMock.astro';
+import ReelGridPath from '../../components/post/ReelGridPath.astro';
+import Footnotes from '../../components/post/Footnotes.astro';
+
+A leader on my team described the music in our first five-minute release video as a "funeral home soundtrack."
+
+We digitize people's old home movies.
+
+<Depth max={1}>
+
+I'd let four AI agents work overnight. I woke up to five versions of a sizzle reel I really liked and an explainer I'd give a C-. The explainer was the one with the symphony.
+
+</Depth>
+
+<Depth min={2}>
+
+I'd give the edit a C-, maybe a D+ in spots. I was also pretty blown away. I'd gone to bed and woken up to a five-minute explainer and five different versions of a 74-second sizzle reel.
+
+</Depth>
+
+<Depth min={3}>
+
+I got my first job out of college making product marketing videos. I'd already been doing it for two or three years as a student partner for a software company. A new feature would come out, I'd record a demo, cut in a screencast and send it around. A lot of those went to salespeople trying to get somebody interested in some really boring enterprise software.
+
+Years later in e-commerce we did Looms, slides, screen recordings with somebody talking over them. I still think video is a great way to get people across a business to understand a change to a piece of software. You can spend half a meeting explaining what happens when somebody clicks a button or you can show them.
+
+</Depth>
+
+What sucks about making a five-minute video is how many times you have to spend five minutes watching it.
+
+<Depth min={2}>
+
+Reading the script out loud takes another five. If the screen changes while you're still talking about the last thing you clicked on, back up, move the cut and watch it again.
+
+</Depth>
+
+<Depth min={3}>
+
+## The four seconds I cared about
+
+In November we decided we'd show the rest of the company what we'd shipped every Wednesday. At 11:35 the night before the first one I turned four AI agents loose on the reel. I wanted five scores to choose from. Around 1:15 in the morning it occurred to me we should probably also explain what we'd shipped.
+
+The reels were done by 2:30. The explainer was ready by 5:15.
+
+</Depth>
+
+Here's the reel I picked. Turn the sound up about 14 seconds in.<Note id="1" />
+
+<Video
+  src="/video/writing/a-release-reel-on-a-120-bpm-grid/reel-cinematic.mp4"
+  poster="/video/writing/a-release-reel-on-a-120-bpm-grid/reel-cinematic-poster.jpg"
+  alt="The 74-second release reel with the cinematic score: a title card, a fast montage, an order reveal on a phone, then photo albums, family sharing, gifts, floor software and an end card."
+  caption="Version 1, as I posted it, with the cinematic score. 74 seconds, with sound."
+  width={1280}
+  height={720}
+/>
+
+Someone opens their order on a phone and the first home movie starts playing. In a lot of home movies the only way you know who's holding the camera is that you can hear them. I wanted the music out of the way for those four seconds.
+
+<Depth min={3}>
+
+At 120 beats per minute in 4/4, four seconds is exactly two bars. I could swap out the entire score and the music would come back in on the same beat without moving a single cut.
+
+</Depth>
+
+<Depth min={4}>
+
+The music agent ranked the electronic score first. I thought the cinematic one fit the home movies better. These are the same 18 seconds of all five. The music drops ten seconds into each excerpt. Try listening to the first two with the sound of the home movie in mind.
+
+<Audio src="/audio/a-release-reel-on-a-120-bpm-grid/electronic-bars-3-11.mp3" caption="Electronic, bars 3 to 11. The music agent ranked this one first." />
+
+<Audio src="/audio/a-release-reel-on-a-120-bpm-grid/cinematic-bars-3-11.mp3" caption="Cinematic, bars 3 to 11. The one I posted." />
+
+<Audio src="/audio/a-release-reel-on-a-120-bpm-grid/indie-pop-bars-3-11.mp3" caption="Indie pop, bars 3 to 11." />
+
+<Audio src="/audio/a-release-reel-on-a-120-bpm-grid/funk-bars-3-11.mp3" caption="Funk, bars 3 to 11." />
+
+<Audio src="/audio/a-release-reel-on-a-120-bpm-grid/americana-bars-3-11.mp3" caption="Americana, bars 3 to 11. Cut from the take with the least fiddle or banjo." />
+
+</Depth>
+
+<Depth min={5}>
+
+The agents split up the iPhone capture, web capture, music and edit. At 30 frames per second each beat gets 15 frames. The cut is 37 bars long, or 2,220 frames.
+
+<ReelGridBars />
+
+Lyria didn't necessarily give us 120 BPM just because we asked for it. The music agent measured each take, cut on four-bar phrases and used Rubber Band to stretch the music to fit. We rendered the picture once and paired it with each score using ffmpeg.
+
+<ReelGridDrop />
+
+The prompt for the last one included "Absolutely no fiddle, no violin, no strings, no banjo." We had Gemini listen to the result. It heard fiddle or banjo about a third of the time. That was the best of seven takes. We used the timestamps to cut around it.
+
+<ReelGridFiddle />
+
+</Depth>
+
+<Depth min={3}>
+
+At 9:07 that morning I posted the five-minute explainer in Slack. Fourteen chapters of text on the screen, no narrator and a symphonic score. The reel went in a reply.
+
+</Depth>
+
+<Depth max={2}>
+
+The reel went in a Slack reply. The video I actually asked everybody to watch was five minutes of on-screen text set to music.
+
+</Depth>
+
+<PullQuote>
+  I'd figured out how to make a five-minute video in my sleep. Everybody else still had to sit through it.
+</PullQuote>
+
+<Depth min={2}>
+
+## Six seconds for Support
+
+Say a customer asks if they can upgrade their Backup plan. You remember something about Backup in this week's release. How much of that video are you going to watch with somebody on hold?
+
+</Depth>
+
+The next night we cut the release into short stories with an AI narrator. Here's one whole story.<Note id="2" />
+
+<Video
+  src="/video/writing/a-release-reel-on-a-120-bpm-grid/reel-v2-cx-backup.mp4"
+  poster="/video/writing/a-release-reel-on-a-120-bpm-grid/reel-v2-cx-backup-poster.jpg"
+  alt="A six-second text card on a pale green background reading 'Backup members can't self-upgrade yet', with word-by-word captions underneath, narrated in an AI voice."
+  caption="Version 2, one per-feature clip, 6 seconds, with the AI narrator. Read the card the way a support agent would."
+  width={1280}
+  height={720}
+/>
+
+<Depth min={2}>
+
+It ends with "send those asks to engineering."
+
+I spent years making videos for salespeople and somehow forgot the part where the person watching has to turn around and explain it to somebody else.
+
+The best advice I got from the team was to write the headline the way somebody in Support would actually say it to a customer. For that one I'd try "You can't upgrade your Backup plan yourself yet." Where to send the request goes underneath.
+
+</Depth>
+
+<Depth min={3}>
+
+I can make that edit on a page in Notion now. I read and approve the script there before we render anything. The first time I got to do this I approved it at 12:47 in the morning without changing a word.
+
+</Depth>
+
+<Depth min={4}>
+
+The next problem was finding those six seconds. I have a pretty good record of how long it took me to talk myself into building a Slack app.
+
+> "wish we could have a tap-through video delivered in Slack"
+
+Nineteen seconds later.
+
+> "ugh dang as I typed that.. we could. make a _simple_ custom slack app."
+
+<ReelGridSlackMock />
+
+One thing we got wrong early on was taking the music for each story from the same spot in the full video. Skip a story and the song would jump. Play a few short clips back to back and it sounded like the music kept starting over.
+
+</Depth>
+
+Each change gets its own reply in Slack now. You can play the whole release or go straight to the six seconds you need while you've got somebody on the phone.
+
+<Depth min={5}>
+
+<ReelGridPath />
+
+The first time I tried the Watch buttons, nothing happened. Then the window opened but the video wouldn't play. By the time I could watch the video I was complaining about how much copy I'd put in the Slack message.
+
+On December 9 the desktop app gave us a black rectangle where the video had been the day before. The same post played fine in a browser. I put an Open in browser button in the player window that day.
+
+</Depth>
+
+<Depth min={3}>
+
+## Try following along on your phone
+
+We'd sped some recordings up as much as 1.7x to fit the time we'd allowed for the clip. Try keeping up with that on your own phone. Now the action plays at normal speed and we time the narration to it.
+
+<Video
+  src="/video/writing/a-release-reel-on-a-120-bpm-grid/reel-2026-50-albums.mp4"
+  poster="/video/writing/a-release-reel-on-a-120-bpm-grid/reel-2026-50-albums-poster.jpg"
+  alt="An 18-second narrated story: a phone shows a grid of sample memories, then opens an album whose colors match its dark red cover, and the All pages view. Word-by-word captions sit under the headline 'Albums on iPhone take the cover's colors.'"
+  caption="2026.50, test four: albums on iPhone. 18 seconds, sample data, with the narrator and a headline burned in."
+  width={1280}
+  height={720}
+/>
+
+</Depth>
+
+<Depth min={4}>
+
+<Video
+  src="/video/writing/a-release-reel-on-a-120-bpm-grid/reel-2026-50-link-preview.mp4"
+  poster="/video/writing/a-release-reel-on-a-120-bpm-grid/reel-2026-50-link-preview-poster.jpg"
+  alt="A 14-second narrated story: four link-preview cards, a landscape photo, a stack of three prints, an album cover and a default card, under the headline 'Shared links show a picture in texts.'"
+  caption="2026.50, test four: link previews. 14 seconds, cards rendered from the app's own code with sample photos."
+  width={1280}
+  height={720}
+/>
+
+Occasionally the narrator would cut off the last word of a line. We tried generating the line again. Same problem. Now we give it one more sentence to read and cut in the pause.
+
+</Depth>
+
+<Depth min={2}>
+
+## Record in the morning
+
+After the funeral home review I asked whether it would help to have me on camera. One reply was that a talking head "would increase its value immensely."
+
+So I asked for a silent cut, one with the AI narrator and one with me. For my part I picked "Record in the morning." The agents built it and tested it with stand-ins.
+
+</Depth>
+
+<Depth max={1}>
+
+We even had a version waiting for me to record my part on camera.
+
+</Depth>
+
+The AI narration was really good. And every week I could read the script, make a couple of edits and go to bed. If I picked “Record in the morning,” everybody would be waiting for me to do it.
+
+<Depth min={2}>
+
+When the agents asked what to do with my version, I said "park."
+
+</Depth>
+
+The folder for my takes is empty.
+
+<Footnotes
+  notes={[
+    {
+      id: '1',
+      body: "The home movie in the phone shot is demo footage.",
+    },
+    {
+      id: '2',
+      body: "That's a stock voice. We never cloned mine.",
+    },
+  ]}
+/>

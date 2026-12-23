@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="380" viewBox="0 0 420 380">
+<g font-family="'Inter Variable', system-ui, sans-serif" font-size="15" fill="#1c1d24">
+
+<rect x="0" y="0" width="420" height="122" rx="6" fill="#ffffff" stroke="#cfcfd1" stroke-width="1.5"/>
+<text x="16" y="26" font-size="16" font-weight="600">The bot's state file</text>
+<text x="16" y="46" font-size="13.5" fill="#55565f">what the bot believes</text>
+<text x="16" y="74" font-size="14.5" fill="#55565f" font-family="'Geist Mono Variable', ui-monospace, monospace">status</text><text x="200" y="74" font-size="14.5" font-weight="600" fill="#1c1d24" font-family="'Geist Mono Variable', ui-monospace, monospace">paused_by_human</text>
+<text x="16" y="96" font-size="14.5" fill="#55565f" font-family="'Geist Mono Variable', ui-monospace, monospace">last_written</text><text x="200" y="96" font-size="14.5" font-weight="600" fill="#1c1d24" font-family="'Geist Mono Variable', ui-monospace, monospace">staff / 25</text>
+<text x="210" y="156" font-size="15" font-weight="600" text-anchor="middle" fill="#2f3eb0" font-family="'Geist Mono Variable', ui-monospace, monospace">not equal</text>
+<path d="M210 130 L210 142" fill="none" stroke="#2f3eb0" stroke-width="2" stroke-linecap="round"/>
+<path d="M210 166 L210 178" fill="none" stroke="#2f3eb0" stroke-width="2" stroke-linecap="round"/>
+<rect x="0" y="188" width="420" height="122" rx="6" fill="#ffffff" stroke="#2f3eb0" stroke-width="2"/>
+<text x="16" y="214" font-size="16" font-weight="600">The live config</text>
+<text x="16" y="234" font-size="13.5" fill="#55565f">what guests actually get</text>
+<text x="16" y="262" font-size="14.5" fill="#55565f" font-family="'Geist Mono Variable', ui-monospace, monospace">share_guest</text><text x="200" y="262" font-size="14.5" font-weight="600" fill="#2f3eb0" font-family="'Geist Mono Variable', ui-monospace, monospace">on</text>
+<text x="16" y="284" font-size="14.5" fill="#55565f" font-family="'Geist Mono Variable', ui-monospace, monospace">share_guest_percent</text><text x="200" y="284" font-size="14.5" font-weight="600" fill="#2f3eb0" font-family="'Geist Mono Variable', ui-monospace, monospace">50</text>
+<rect x="0" y="330" width="420" height="44" rx="6" fill="none" stroke="#1c1d24" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="16" y="357" font-size="14.5" fill="#1c1d24">Missing: a command for "a human finished the ladder"</text>
+</g>
+</svg>

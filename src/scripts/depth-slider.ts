@@ -805,6 +805,14 @@ class DepthController {
       return;
     }
     const blocks = changing.filter((w) => !w.inline);
+    // CSS hides the player, but doesn't stop a clip the reader started.
+    for (const w of blocks) {
+      if (!w.levels.has(next)) {
+        for (const player of w.el.querySelectorAll<HTMLMediaElement>('audio, video')) {
+          if (!player.paused) player.pause();
+        }
+      }
+    }
     const inlines = changing.filter((w) => w.inline);
     const hosts = new Set<HTMLElement>();
     for (const w of inlines) if (w.host) hosts.add(w.host);
