@@ -1,0 +1,104 @@
+---
+/**
+ * The bot's own status posts, scrubbed of channel names. Three real messages
+ * from the first run and the second: an advance, the rollback, the pause.
+ * The kind of post is carried by a text label, never by color alone.
+ */
+const messages = [
+  {
+    when: 'Dec 1, 21:23 UTC',
+    kind: 'Advance',
+    text: 'share_guest ramp: advanced staff/25 -> staff/50. Step staff/25: n=24 guest submits, no-view 20.8%.',
+  },
+  {
+    when: 'Dec 2, 18:23 UTC',
+    kind: 'Rollback',
+    text: 'share_guest ramp: ROLLED BACK to staff/0 from on (no-view above 30% with n>=20). n=80 guest submits, no-view 31.2%; link checks 559, 0 failed. Terminal until a human resets the bot.',
+    hot: true,
+  },
+  {
+    when: 'Dec 17, 14:23 UTC',
+    kind: 'Pause',
+    text: 'share_guest ramp: paused, a human is in charge (pause file present). Config left as is; the bot will do nothing until reset.',
+  },
+];
+---
+
+<figure class="msgs">
+  <div class="list">
+    {
+      messages.map((m) => (
+        <div class:list={['msg', { hot: m.hot }]}>
+          <div class="meta">
+            <span class="who">bot</span>
+            <span class="kind">{m.kind}</span>
+            <time>{m.when}</time>
+          </div>
+          <p>{m.text}</p>
+        </div>
+      ))
+    }
+  </div>
+  <figcaption>Three of the bot's own posts, copied from its log. Channel names removed.</figcaption>
+</figure>
+
+<style>
+  .msgs {
+    margin: var(--space-xl) 0;
+  }
+  .list {
+    display: grid;
+    gap: var(--space-sm);
+  }
+  .msg {
+    padding: var(--space-sm) var(--space-md);
+    border: 1px solid var(--rule);
+    border-left: 3px solid var(--rule);
+    border-radius: 6px;
+    background: var(--surface);
+  }
+  .msg.hot {
+    border-left-color: var(--accent);
+    border-left-width: 5px;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--space-2xs) var(--space-sm);
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--text-muted);
+  }
+  .who {
+    font-weight: 600;
+    color: var(--text);
+  }
+  .kind {
+    padding: 0 0.4em;
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-size: 0.68rem;
+  }
+  .hot .kind {
+    color: var(--accent);
+    border-color: var(--accent);
+    font-weight: 600;
+  }
+  time {
+    margin-left: auto;
+  }
+  .msg p {
+    margin: var(--space-2xs) 0 0;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+  figcaption {
+    margin-top: var(--space-sm);
+    font-size: 0.86rem;
+    color: var(--text-muted);
+  }
+</style>

@@ -79,10 +79,10 @@ function readProp(attrs: string, name: 'min' | 'max'): number | undefined {
   return Number(m[1] ?? m[2]);
 }
 
-/** Run `fn` over the body with code set aside, then put the code back. */
+/** Preserve examples verbatim, but leave private MDX notes out of the reading time. */
 function outsideCode(body: string, fn: (text: string) => string): string {
   const code: string[] = [];
-  const masked = body.replace(CODE, (m) => `${code.push(m) - 1}`);
+  const masked = body.replace(CODE, (m) => (m.startsWith('{/*') ? ' ' : `${code.push(m) - 1}`));
   return fn(masked).replace(SLOT, (_m, i: string) => code[Number(i)]);
 }
 
@@ -96,8 +96,7 @@ export function usesDepth(body: string): boolean {
   return found;
 }
 
-/** The raw MDX body with every <Depth> outside `level` removed (and the tags
- *  stripped from the ones that stay). Feeds `reading-time`. */
+/** Estimate reading time from the text at one depth, including code examples. */
 export function depthBodyAt(body: string, level: DepthLevel): string {
   return outsideCode(body, (text) => {
     let out = text;
@@ -111,6 +110,10 @@ export function depthBodyAt(body: string, level: DepthLevel): string {
         return level >= min && level <= max ? inner : '';
       });
     }
-    return out;
+    // Imported components and media paths aren't prose. Count a clip's caption
+    // once, without also counting the alt description of the same scene.
+    return out
+      .replace(/^import .+ from ['"][^'"]+['"];?$/gm, '')
+      .replace(/<(?:Video|Figure|BeforeAfter|Audio)\b[^>]*\/>/g, (tag) => tag.match(/\bcaption="([^"]*)"/)?.[1] ?? '');
   });
 }

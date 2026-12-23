@@ -1,0 +1,14 @@
+---
+import lightSvg from '../../assets/diagrams/reel-grid-drop-light.svg?raw';
+import darkSvg from '../../assets/diagrams/reel-grid-drop-dark.svg?raw';
+import Chart from './Chart.astro';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  title="Five scores, one hole"
+  caption="Loudness of each score over bars 3 to 11, per quarter second, on one shared scale. The accent bars are bars 8 and 9, where the reveal plays its own sound. Measured from the excerpts below."
+>
+  Five rows of loudness bars for the Electronic, Cinematic, Indie pop, Funk and Americana scores across bars 3 to 11. All five stay loud, then fall to near silence during bars 8 and 9, and rise back at the downbeat of bar 10.
+</Chart>

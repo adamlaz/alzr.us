@@ -1,0 +1,14 @@
+---
+import lightSvg from '../../assets/diagrams/reel-grid-bars-light.svg?raw';
+import darkSvg from '../../assets/diagrams/reel-grid-bars-dark.svg?raw';
+import Chart from './Chart.astro';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  title="37 bars, one picture"
+  caption="Section bars from the reel's timing table. The accent block is the two-bar drop-out. Dotted lines mark every fourth bar, where the scores were spliced."
+>
+  Gantt-style strip of the 37-bar reel at 120 BPM, 2 seconds a bar, 74 seconds in all. Title card, bars 1 to 2. Montage, 3 to 6. Reveal, 7 to 10, with a drop-out on bars 8 to 9. Albums, 10 and a half to 12. Edit, favorite, hide, 13 to 14. A link opens the app, 15 to 16. Family, 17 to 21. Gifts, 22 to 26. The plant's floor software, 27 to 31. Also this week, 32 to 35. End card, 36 to 37. Dotted lines mark the 4-bar phrase boundaries at bars 1, 5, 9, and so on.
+</Chart>

@@ -1,0 +1,223 @@
+---
+/**
+ * A redraw of the release post as the Slack app builds it: the main post, one
+ * thread reply, and the player layout. Not a screenshot. Text and structure
+ * come from the app's block builders (main post: heading, one summary line,
+ * Watch and Who watched, a context line; reply: numbered headline, one meta
+ * line, Play and Details; player: bars above, clip, Back / n of N / Next below).
+ */
+---
+
+<figure class="mock" aria-labelledby="mock-cap">
+  <div class="mock-grid">
+    <div class="msg" aria-hidden="true">
+      <div class="who"><span class="avatar">R</span><span class="name">Release bot</span><span class="tag">APP</span></div>
+      <p class="head"><strong>Release 2026.50 · Wed Dec 9</strong><br />16 changes in about 5 min.</p>
+      <div class="btns"><span class="btn primary">▶ Watch</span><span class="btn">Who watched</span></div>
+      <p class="ctx">👀 Nobody has watched yet · React and ask questions in the thread</p>
+
+      <div class="thread">
+        <div class="reply">
+          <div class="reply-text">
+            <p class="head"><strong>3. Albums on iPhone take the cover's colors.</strong><br /><span class="meta">Section name · 0:18</span></p>
+            <div class="btns"><span class="btn">▶ Play</span><span class="btn">Details</span></div>
+          </div>
+          <div class="thumb"><span>poster frame</span></div>
+        </div>
+        <p class="ctx">Any emoji reaction works on each reply.</p>
+      </div>
+    </div>
+
+    <div class="player" aria-hidden="true">
+      <div class="bars-row">
+        <span class="ic">❚❚</span>
+        <span class="bars"><i class="on"></i><i class="on"></i><i class="cur"></i><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="ic">♪</span>
+        <span class="ic">⛶</span>
+      </div>
+      <div class="stage"><span>the clip, with its own headline and captions burned in</span></div>
+      <div class="nav-row"><span class="pill">◀ Back</span><span class="count">3 of 16 · section</span><span class="pill">Next ▶</span></div>
+    </div>
+  </div>
+  <p class="visually-hidden">
+    Redrawn mock of the Slack release post. The main message reads "Release 2026.50, Wed Dec 9. 16 changes in about 5
+    min." with Watch and Who watched buttons and a line saying nobody has watched yet. Below it, one thread reply:
+    "3. Albums on iPhone take the cover's colors," a section and length line, Play and Details buttons, and a poster
+    thumbnail. Beside it, the player layout: a row above the clip with pause, one progress bar per story, sound and
+    full screen; the clip; and a row below with Back, "3 of 16" and Next.
+  </p>
+  <figcaption id="mock-cap">
+    Redrawn, not a screenshot. The structure and wording follow the app's real message builders; the section name and
+    the "3." are placeholders. Beside it, or below it on a phone, the player the Watch button opens.
+  </figcaption>
+</figure>
+
+<style>
+  .mock {
+    margin: var(--space-xl) 0;
+  }
+  .mock-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: var(--space-md);
+    align-items: start;
+  }
+  @media (max-width: 640px) {
+    .mock-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  .msg,
+  .player {
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background: var(--surface);
+    padding: 0.9rem 1rem;
+    font-family: var(--font-body, inherit);
+    font-size: 0.86rem;
+    line-height: 1.4;
+    color: var(--text);
+  }
+  .msg p {
+    margin: 0.35rem 0;
+    font-size: 0.86rem;
+  }
+  .who {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.4rem;
+  }
+  .avatar {
+    display: inline-grid;
+    place-items: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 4px;
+    background: var(--accent);
+    color: var(--bg);
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+  .name {
+    font-weight: 600;
+  }
+  .tag {
+    font-size: 0.65rem;
+    letter-spacing: 0.04em;
+    padding: 0.05rem 0.3rem;
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    color: var(--text-soft);
+  }
+  .btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.5rem 0;
+  }
+  .btn {
+    border: 1px solid var(--text-soft);
+    border-radius: 4px;
+    padding: 0.2rem 0.65rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+  .btn.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--bg);
+  }
+  .ctx,
+  .meta {
+    color: var(--text-soft);
+    font-size: 0.78rem;
+  }
+  .thread {
+    margin: 0.8rem 0 0 0.9rem;
+    padding-left: 0.8rem;
+    border-left: 2px solid var(--rule);
+  }
+  .reply {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.8rem;
+  }
+  .thumb {
+    flex: none;
+    width: 4.6rem;
+    height: 3.6rem;
+    border: 1px dashed var(--text-soft);
+    border-radius: 4px;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    color: var(--text-soft);
+    font-size: 0.65rem;
+    padding: 0.25rem;
+  }
+  .player {
+    display: grid;
+    gap: 0.55rem;
+  }
+  .bars-row,
+  .nav-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+  }
+  .ic {
+    color: var(--text-soft);
+  }
+  .bars {
+    flex: 1;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: 2px;
+  }
+  .bars i {
+    height: 3px;
+    border-radius: 2px;
+    background: var(--rule);
+  }
+  .bars i.on {
+    background: var(--text);
+  }
+  .bars i.cur {
+    background: var(--accent);
+  }
+  .stage {
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    background: color-mix(in oklch, var(--text) 88%, var(--accent));
+    color: var(--bg);
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 0.8rem;
+    font-size: 0.75rem;
+  }
+  .nav-row {
+    justify-content: space-between;
+  }
+  .pill {
+    border: 1px solid var(--text-soft);
+    border-radius: 999px;
+    padding: 0.1rem 0.6rem;
+    font-weight: 600;
+  }
+  .count {
+    color: var(--text-soft);
+  }
+  figcaption {
+    margin-top: var(--space-xs);
+    font-family: var(--font-display);
+    font-variation-settings: 'opsz' 16, 'SOFT' 60, 'WONK' 0;
+    font-style: italic;
+    font-size: 0.92rem;
+    color: var(--text-soft);
+    text-wrap: balance;
+  }
+</style>

@@ -1,0 +1,75 @@
+---
+/**
+ * <UseSetupMessages> -- the two messages I sent the agent that evening,
+ * verbatim, with their times (Eastern).
+ */
+const messages = [
+  {
+    time: '8:12 PM',
+    label: 'Queued mid-build',
+    text: "Hold on, before you make any changes, let's discuss a little bit, please.",
+  },
+  {
+    time: '8:18 PM',
+    label: 'Six minutes later',
+    text: "No, don't do any of those things. I don't wanna add more automations for the team right now. I wanna add things to help us use our setup, not make it so we don't know things that are going on, like automating a bunch of tasks to change status. If anything, we should just be having more skills and things to make sure the statuses of tasks get updated as work is getting done, but also that tasks have the right information and all that kind of stuff. Just so all of this isn't a distraction from the actual work we're trying to get done, that's the entire point.",
+  },
+];
+---
+
+<div class="msgs" role="group" aria-label="Two messages to my agent that Saturday night">
+  {
+    messages.map((m) => (
+      <figure class="msg">
+        <figcaption class="meta">
+          <span class="time">{m.time}</span>
+          <span class="eyebrow">{m.label}</span>
+        </figcaption>
+        <blockquote>{m.text}</blockquote>
+      </figure>
+    ))
+  }
+</div>
+
+<style>
+  .msgs {
+    margin: var(--space-lg) 0;
+    display: grid;
+    gap: var(--space-sm);
+  }
+  .msg {
+    margin: 0;
+    padding: var(--space-sm) var(--space-md);
+    border: 1px solid var(--rule);
+    border-left: 2px solid var(--accent);
+    border-radius: 0 6px 6px 0;
+    background: color-mix(in oklch, var(--accent) 2.5%, var(--surface));
+  }
+  .meta {
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-2xs);
+  }
+  .time {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    color: var(--accent);
+  }
+  .eyebrow {
+    color: var(--text-muted);
+  }
+  .msg blockquote {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-left: 0;
+    quotes: none;
+    font-style: normal;
+    font-family: var(--font-body, inherit);
+    font-size: 0.97rem;
+    line-height: 1.55;
+    color: var(--text);
+    text-wrap: pretty;
+  }
+</style>

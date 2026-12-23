@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="558" viewBox="0 0 420 558">
+<g font-family="'Inter Variable', system-ui, sans-serif" font-size="15" fill="#eceae4">
+
+<rect x="2" y="4" width="158" height="46" rx="6" fill="#1d1d24" stroke="#3a3a43" stroke-width="1.5"/>
+<text x="16" y="24" font-size="16" font-weight="600" fill="#eceae4" font-family="'Geist Mono Variable', ui-monospace, monospace">staff / 0</text>
+<text x="16" y="42" font-size="13.5" fill="#b9b7b1">staff-only, no guests</text>
+<rect x="2" y="88" width="158" height="46" rx="6" fill="#1d1d24" stroke="#3a3a43" stroke-width="1.5"/>
+<text x="16" y="108" font-size="16" font-weight="600" fill="#eceae4" font-family="'Geist Mono Variable', ui-monospace, monospace">staff / 25</text>
+<text x="16" y="126" font-size="13.5" fill="#b9b7b1">25% of guest tokens</text>
+<rect x="2" y="172" width="158" height="46" rx="6" fill="#1d1d24" stroke="#3a3a43" stroke-width="1.5"/>
+<text x="16" y="192" font-size="16" font-weight="600" fill="#eceae4" font-family="'Geist Mono Variable', ui-monospace, monospace">staff / 50</text>
+<text x="16" y="210" font-size="13.5" fill="#b9b7b1">50% of guest tokens</text>
+<rect x="2" y="256" width="158" height="46" rx="6" fill="#1d1d24" stroke="#3a3a43" stroke-width="1.5"/>
+<text x="16" y="276" font-size="16" font-weight="600" fill="#eceae4" font-family="'Geist Mono Variable', ui-monospace, monospace">on</text>
+<text x="16" y="294" font-size="13.5" fill="#b9b7b1">every guest</text>
+<rect x="2" y="340" width="158" height="46" rx="6" fill="#8fa1ef" stroke="#8fa1ef" stroke-width="1.5"/>
+<text x="16" y="360" font-size="16" font-weight="600" fill="#14141a" font-family="'Geist Mono Variable', ui-monospace, monospace">done</text>
+<text x="16" y="378" font-size="13.5" fill="#14141a">held 24 hours</text>
+<path d="M30 50 L30 87" fill="none" stroke="#eceae4" stroke-width="2" stroke-linecap="round"/>
+<path d="M25 80 L30 87" fill="none" stroke="#eceae4" stroke-width="2" stroke-linecap="round"/>
+<path d="M35 80 L30 87" fill="none" stroke="#eceae4" stroke-width="2" stroke-linecap="round"/>
+<text x="44" y="74" font-size="13.5" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace">launch</text>
+<path d="M30 134 L30 171" fill="none" stroke="#eceae4" stroke-width="2" stroke-linecap="round"/>
+<path d="M25 164 L30 171" fill="none" stroke="#eceae4" stroke-width="2" stroke-linecap="round"/>
+<path d="M35 164 L30 171" fill="none" stroke="#eceae4" stroke-width="2" stroke-linecap="round"/>
+<text x="44" y="158" font-size="13.5" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace">after 6h, 20+ submits</text>
+<path d="M30 218 L30 255" fill="none" stroke="#eceae4" stroke-width="2" stroke-linecap="round"/>
+<path d="M25 248 L30 255" fill="none" stroke="#eceae4" stroke-width="2" stroke-linecap="round"/>
+<path d="M35 248 L30 255" fill="none" stroke="#eceae4" stroke-width="2" stroke-linecap="round"/>
+<text x="44" y="242" font-size="13.5" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace">after 6h, 20+ submits</text>
+<path d="M30 302 L30 339" fill="none" stroke="#eceae4" stroke-width="2" stroke-linecap="round"/>
+<path d="M25 332 L30 339" fill="none" stroke="#eceae4" stroke-width="2" stroke-linecap="round"/>
+<path d="M35 332 L30 339" fill="none" stroke="#eceae4" stroke-width="2" stroke-linecap="round"/>
+<text x="44" y="326" font-size="13.5" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace">held 24h, 20+ submits</text>
+<path d="M160 111 L238 111" fill="none" stroke="#8fa1ef" stroke-width="1.75" stroke-dasharray="5 4" stroke-linecap="round"/>
+<path d="M160 195 L238 195" fill="none" stroke="#8fa1ef" stroke-width="1.75" stroke-dasharray="5 4" stroke-linecap="round"/>
+<path d="M160 279 L238 279" fill="none" stroke="#8fa1ef" stroke-width="1.75" stroke-dasharray="5 4" stroke-linecap="round"/>
+<path d="M238 111 L238 292" fill="none" stroke="#8fa1ef" stroke-width="1.75" stroke-dasharray="5 4" stroke-linecap="round"/>
+<path d="M238 279 L238 292" fill="none" stroke="#8fa1ef" stroke-width="1.75" stroke-dasharray="5 4" stroke-linecap="round"/>
+<path d="M238 292 L261 292" fill="none" stroke="#8fa1ef" stroke-width="2" stroke-linecap="round"/>
+<path d="M253 287 L261 292" fill="none" stroke="#8fa1ef" stroke-width="2" stroke-linecap="round"/>
+<path d="M253 297 L261 292" fill="none" stroke="#8fa1ef" stroke-width="2" stroke-linecap="round"/>
+<rect x="262" y="242" width="156" height="100" rx="6" fill="#1d1d24" stroke="#8fa1ef" stroke-width="2"/>
+<text x="274" y="266" font-size="16" font-weight="600" font-family="'Geist Mono Variable', ui-monospace, monospace">Rolled back</text>
+<text x="274" y="286" font-size="13.5" fill="#b9b7b1">writes staff / 0</text>
+<text x="274" y="308" font-size="13.5">no-view over 30%</text>
+<text x="274" y="326" font-size="13.5">on 20+ submits</text>
+<rect x="2" y="420" width="416" height="84" rx="6" fill="none" stroke="#eceae4" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="16" y="444" font-size="16" font-weight="600" font-family="'Geist Mono Variable', ui-monospace, monospace">Paused by human</text>
+<text x="16" y="466" font-size="13.5" fill="#b9b7b1">From any step: the live config differs from</text>
+<text x="16" y="486" font-size="13.5" fill="#b9b7b1">what the bot last wrote, or a pause file exists.</text>
+<text x="2" y="530" font-size="13.5" fill="#b9b7b1">Rolled back, paused and done are all terminal.</text>
+<text x="2" y="550" font-size="13.5" fill="#b9b7b1">Only a human reset leaves them.</text>
+</g>
+</svg>

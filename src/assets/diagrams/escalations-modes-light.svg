@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="386" viewBox="0 0 420 386">
+<g font-family="'Inter Variable', system-ui, sans-serif" font-size="15" fill="#1c1d24">
+<rect x="0" y="8" width="4" height="58" rx="2" fill="#2f3eb0"/>
+<text x="16" y="22" font-size="15" font-weight="600">Original stuck in cold storage</text>
+<text x="16" y="43" font-size="14"><tspan fill="#55565f">Sees:</tspan> Membership fine, library empty</text>
+<text x="16" y="63" font-size="14"><tspan fill="#2f3eb0" font-weight="600">Fix:</tspan> Restore the originals in batches</text>
+<path d="M0 76 L420 76" fill="none" stroke="#e3e2de" stroke-width="1" stroke-linecap="round"/>
+<rect x="0" y="86" width="4" height="58" rx="2" fill="#2f3eb0"/>
+<text x="16" y="100" font-size="15" font-weight="600">File with no owner</text>
+<text x="16" y="121" font-size="14"><tspan fill="#55565f">Sees:</tspan> Order full on the website, thin in the app</text>
+<text x="16" y="141" font-size="14"><tspan fill="#2f3eb0" font-weight="600">Fix:</tspan> About 450,000 ownerless files get an owner</text>
+<path d="M0 154 L420 154" fill="none" stroke="#e3e2de" stroke-width="1" stroke-linecap="round"/>
+<rect x="0" y="164" width="4" height="58" rx="2" fill="#2f3eb0"/>
+<text x="16" y="178" font-size="15" font-weight="600">File on the wrong owner</text>
+<text x="16" y="199" font-size="14"><tspan fill="#55565f">Sees:</tspan> Other people’s files, or an empty order</text>
+<text x="16" y="219" font-size="14"><tspan fill="#2f3eb0" font-weight="600">Fix:</tspan> Hourly relink skips the catch-all</text>
+<path d="M0 232 L420 232" fill="none" stroke="#e3e2de" stroke-width="1" stroke-linecap="round"/>
+<rect x="0" y="242" width="4" height="58" rx="2" fill="#2f3eb0"/>
+<text x="16" y="256" font-size="15" font-weight="600">Email the tools can’t match</text>
+<text x="16" y="277" font-size="14"><tspan fill="#55565f">Sees:</tspan> Support’s lookup comes up empty</text>
+<text x="16" y="297" font-size="14"><tspan fill="#2f3eb0" font-weight="600">Fix:</tspan> Lookup matches more kinds of sign-in</text>
+<path d="M0 310 L420 310" fill="none" stroke="#e3e2de" stroke-width="1" stroke-linecap="round"/>
+<rect x="0" y="320" width="4" height="58" rx="2" fill="#2f3eb0"/>
+<text x="16" y="334" font-size="15" font-weight="600">Family list that renders empty</text>
+<text x="16" y="355" font-size="14"><tspan fill="#55565f">Sees:</tspan> A count, then nothing</text>
+<text x="16" y="375" font-size="14"><tspan fill="#2f3eb0" font-weight="600">Fix:</tspan> The list asks for fronts, for every family</text>
+
+</g>
+</svg>

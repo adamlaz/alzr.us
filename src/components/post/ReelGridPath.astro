@@ -1,0 +1,15 @@
+---
+import lightSvg from '../../assets/diagrams/reel-grid-path-light.svg?raw';
+import darkSvg from '../../assets/diagrams/reel-grid-path-dark.svg?raw';
+import Chart from './Chart.astro';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  title="From a release page to a thread"
+  caption="The delivery path as the Slack app's own docs describe it. The gate is the one step with a person in it."
+  maxWidth={460}
+>
+  Six steps in order. Release page: what shipped, read by an agent. Script gate: a person approves the words, and nothing renders before that. Render: one clip per story and one music track. Slack post: three lines and a Watch button. Thread: one reply per story with a thumbnail. Player: plays every story back to back.
+</Chart>

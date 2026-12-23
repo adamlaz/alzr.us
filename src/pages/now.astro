@@ -2,93 +2,67 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
-const updated = new Date('2026-08-15');
+const updated = new Date('2026-12-22');
 const formatted = updated.toLocaleDateString('en-US', {
   year: 'numeric',
   month: 'long',
   day: 'numeric',
+  timeZone: 'UTC',
 });
 
-const posts = (await getCollection('writing', ({ data }) => import.meta.env.DEV || !data.draft)).sort(
+const posts = (await getCollection('writing', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.date.getTime() - a.data.date.getTime(),
 );
 const latest = posts[0];
 ---
 
-<BaseLayout title="Now -- alzr.us" description="What Adam Lazarus is working on this month.">
+<BaseLayout title="Now -- alzr.us" description="What Adam Lazarus is up to in St. Pete.">
   <h1 class="route-title" transition:name="route-now">Now</h1>
-  <p class="kicker">
-    A <a href="https://nownownow.com/about" rel="external">/now page</a>: what's actually
-    on my desk this month. The longer arc is on <a href="/projects">Work</a>.
+  <p class="eyebrow dateline">
+    St. Pete · <time datetime={updated.toISOString()}>{formatted}</time>
   </p>
 
-  <ul class="now-list">
-    <li>
-      <strong>Day job-</strong> the senior mobile hire from the
-      <a href="/writing/the-interview-after-the-research">hiring posts</a> landed and
-      started; the research workflow behind it got packaged as a kit a teammate now
-      runs (<a href="/writing/giving-the-brief-away">that story</a>), and it's pointed
-      at an engineering-leadership search next.
-    </li>
-    <li>
-      <strong>Advisory-</strong> the diagnostic I owed a write-up finally has one-
-      <a href="/writing/nine-hypotheses-three-days-onsite">Nine hypotheses, three days
-      onsite</a>. The survey package is in the client's hands for the 90-day re-run.
-    </li>
-    <li>
-      <strong>Writing-</strong> five drafts cleared the editorial gate in one August push;
-      twelve posts on the site now.{
-        latest && (
-          <Fragment>
-            {' '}
-            Latest- <a href={`/writing/${latest.id}`}>{latest.data.title}</a>.
-          </Fragment>
-        )
-      }
-    </li>
-    <li>
-      <strong>Personal tooling-</strong> the morning vault automation keeps growing-
-      newest pieces are a drafted daily standup and reply drafts for texts I haven't
-      answered (drafts only; nothing sends itself). The 3D printer queue is its own
-      backlog now- see <a href="/writing/cad-by-conversation">CAD by conversation</a>.
-    </li>
-  </ul>
-
-  <p class="updated">
-    Last updated: <time datetime={updated.toISOString()}>{formatted}</time>
+  <p>
+    I owe <a href="/writing/thirteen-rounds-of-support-escalations/">our support team</a>
+    a Restore button. If you call about an old order, whoever picks up should be able to
+    get your home movies out of storage without waiting on me.
   </p>
+  <p>
+    We're <a href="/writing/816-applications-in-32-hours/">hiring for four roles</a>.
+    I'm trying to spend more of each interview working on a problem together.
+  </p>
+  <p>
+    At home I usually have <a href="/writing/tiny-tampa-bay/">Tiny Tampa Bay</a> on the TV.
+    Every so often I look up to see what's coming under the Skyway.
+  </p>
+
+  {
+    latest && (
+      <aside class="latest">
+        <span class="eyebrow">Latest post</span>
+        <a href={`/writing/${latest.id}/`}>{latest.data.title}</a>
+        <a class="archive" href="/writing/">All {posts.length} posts</a>
+      </aside>
+    )
+  }
 </BaseLayout>
 
 <style>
-  /* .kicker is a shared primitive in global.css. */
-  .now-list {
-    list-style: none;
-    margin: 0;
-    padding: 0;
+  .dateline {
+    margin-bottom: var(--intro-gap);
   }
 
-  .now-list li {
-    padding: var(--list-gap) 0;
-    border-bottom: 1px solid var(--rule);
-    color: var(--text);
+  .latest {
+    margin-top: var(--space-lg);
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--rule);
+    display: grid;
+    justify-items: start;
+    gap: var(--space-2xs);
   }
 
-  .now-list li:last-child {
-    border-bottom: 0;
-  }
-
-  .now-list strong {
-    font-family: var(--font-display);
-    font-variation-settings: 'opsz' 18, 'SOFT' 50, 'WONK' 0;
-    font-weight: 500;
-    color: var(--text);
-    margin-right: var(--space-2xs);
-  }
-
-  .updated {
-    margin-top: var(--space-xl);
-    font-family: var(--font-mono);
-    font-size: var(--text-eyebrow);
-    color: var(--text-muted);
+  .archive {
+    font-size: 0.9rem;
+    color: var(--text-soft);
   }
 </style>

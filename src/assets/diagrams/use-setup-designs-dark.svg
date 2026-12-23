@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="318" viewBox="0 0 420 318">
+<g font-family="'Inter Variable', system-ui, sans-serif" font-size="15" fill="#eceae4">
+<text x="0" y="18" font-size="16" font-weight="600" fill="#eceae4" font-family="'Fraunces Variable', 'Iowan Old Style', Georgia, serif">A job on my Mac</text>
+<text x="0" y="38" font-size="13.5" fill="#b9b7b1" font-style="italic">what I almost shipped</text><rect x="1" y="58" width="198" height="70" rx="4" fill="none" stroke="#5c5c64" stroke-width="1.25"/>
+<text x="12" y="78" font-size="13.5" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace" letter-spacing="0.5">WHO ACTS</text>
+<text x="12" y="99" font-size="15" font-weight="500" fill="#eceae4">A Wednesday job,</text>
+<text x="12" y="117" font-size="15" font-weight="500" fill="#eceae4">no one in the room</text>
+<path d="M100 130 L100 147" fill="none" stroke="#5c5c64" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M96 142 L100 147" fill="none" stroke="#5c5c64" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M104 142 L100 147" fill="none" stroke="#5c5c64" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="1" y="150" width="198" height="70" rx="4" fill="none" stroke="#5c5c64" stroke-width="1.25"/>
+<text x="12" y="170" font-size="13.5" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace" letter-spacing="0.5">WHAT IT CHANGES</text>
+<text x="12" y="191" font-size="15" font-weight="500" fill="#eceae4">Every linked task</text>
+<text x="12" y="209" font-size="15" font-weight="500" fill="#eceae4">sitting in In QA</text>
+<path d="M100 222 L100 239" fill="none" stroke="#5c5c64" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M96 234 L100 239" fill="none" stroke="#5c5c64" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M104 234 L100 239" fill="none" stroke="#5c5c64" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="1" y="242" width="198" height="70" rx="4" fill="none" stroke="#eceae4" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="12" y="262" font-size="13.5" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace" letter-spacing="0.5">WHO SEES IT</text>
+<text x="12" y="283" font-size="15" font-weight="500" fill="#eceae4">Whoever finds</text>
+<text x="12" y="301" font-size="15" font-weight="500" fill="#eceae4">it afterward</text>
+
+<text x="220" y="18" font-size="16" font-weight="600" fill="#8fa1ef" font-family="'Fraunces Variable', 'Iowan Old Style', Georgia, serif">A skill in their session</text>
+<text x="220" y="38" font-size="13.5" fill="#b9b7b1" font-style="italic">what shipped</text><rect x="221" y="58" width="198" height="70" rx="4" fill="none" stroke="#5c5c64" stroke-width="1.25"/>
+<text x="232" y="78" font-size="13.5" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace" letter-spacing="0.5">WHO ACTS</text>
+<text x="232" y="99" font-size="15" font-weight="500" fill="#eceae4">The person, when</text>
+<text x="232" y="117" font-size="15" font-weight="500" fill="#eceae4">they run it</text>
+<path d="M320 130 L320 147" fill="none" stroke="#5c5c64" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M316 142 L320 147" fill="none" stroke="#5c5c64" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M324 142 L320 147" fill="none" stroke="#5c5c64" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="221" y="150" width="198" height="70" rx="4" fill="none" stroke="#5c5c64" stroke-width="1.25"/>
+<text x="232" y="170" font-size="13.5" fill="#b9b7b1" font-family="'Geist Mono Variable', ui-monospace, monospace" letter-spacing="0.5">WHAT IT CHANGES</text>
+<text x="232" y="191" font-size="15" font-weight="500" fill="#eceae4">Only tasks they</text>
+<text x="232" y="209" font-size="15" font-weight="500" fill="#eceae4">own, with evidence</text>
+<path d="M320 222 L320 239" fill="none" stroke="#5c5c64" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M316 234 L320 239" fill="none" stroke="#5c5c64" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M324 234 L320 239" fill="none" stroke="#5c5c64" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="221" y="242" width="198" height="70" rx="4" fill="#8fa1ef" stroke="#8fa1ef" stroke-width="2"/>
+<text x="232" y="262" font-size="13.5" fill="#14141a" font-family="'Geist Mono Variable', ui-monospace, monospace" letter-spacing="0.5">WHO SEES IT</text>
+<text x="232" y="283" font-size="15" font-weight="500" fill="#14141a">The same person,</text>
+<text x="232" y="301" font-size="15" font-weight="500" fill="#14141a">a receipt per move</text>
+
+</g>
+</svg>

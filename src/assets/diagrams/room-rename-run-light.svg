@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="274" viewBox="0 0 420 274">
+<g font-family="'Inter Variable', system-ui, sans-serif" font-size="15" fill="#1c1d24">
+
+<path d="M24 120 L396 120" fill="none" stroke="#8a8a90" stroke-width="1" stroke-linecap="round"/>
+<path d="M24 116 L24 124" fill="none" stroke="#8a8a90" stroke-width="1" stroke-linecap="round"/>
+<text x="24" y="142" font-size="13.5" text-anchor="middle" fill="#55565f" font-family="'Geist Mono Variable', ui-monospace, monospace">:10</text>
+<path d="M77.1 116 L77.1 124" fill="none" stroke="#8a8a90" stroke-width="1" stroke-linecap="round"/>
+<text x="77.1" y="142" font-size="13.5" text-anchor="middle" fill="#55565f" font-family="'Geist Mono Variable', ui-monospace, monospace">:11</text>
+<path d="M130.3 116 L130.3 124" fill="none" stroke="#8a8a90" stroke-width="1" stroke-linecap="round"/>
+<text x="130.3" y="142" font-size="13.5" text-anchor="middle" fill="#55565f" font-family="'Geist Mono Variable', ui-monospace, monospace">:12</text>
+<path d="M183.4 116 L183.4 124" fill="none" stroke="#8a8a90" stroke-width="1" stroke-linecap="round"/>
+<text x="183.4" y="142" font-size="13.5" text-anchor="middle" fill="#55565f" font-family="'Geist Mono Variable', ui-monospace, monospace">:13</text>
+<path d="M236.6 116 L236.6 124" fill="none" stroke="#8a8a90" stroke-width="1" stroke-linecap="round"/>
+<text x="236.6" y="142" font-size="13.5" text-anchor="middle" fill="#55565f" font-family="'Geist Mono Variable', ui-monospace, monospace">:14</text>
+<path d="M289.7 116 L289.7 124" fill="none" stroke="#8a8a90" stroke-width="1" stroke-linecap="round"/>
+<text x="289.7" y="142" font-size="13.5" text-anchor="middle" fill="#55565f" font-family="'Geist Mono Variable', ui-monospace, monospace">:15</text>
+<path d="M342.9 116 L342.9 124" fill="none" stroke="#8a8a90" stroke-width="1" stroke-linecap="round"/>
+<text x="342.9" y="142" font-size="13.5" text-anchor="middle" fill="#55565f" font-family="'Geist Mono Variable', ui-monospace, monospace">:16</text>
+<path d="M396 116 L396 124" fill="none" stroke="#8a8a90" stroke-width="1" stroke-linecap="round"/>
+<text x="396" y="142" font-size="13.5" text-anchor="middle" fill="#55565f" font-family="'Geist Mono Variable', ui-monospace, monospace">:17</text>
+<path d="M183.4 120 L396 120" fill="none" stroke="#2f3eb0" stroke-width="7" stroke-linecap="round"/>
+<circle cx="24" cy="120" r="6" fill="#f6f5f1" stroke="#1c1d24" stroke-width="2.5"/>
+<circle cx="183.4" cy="120" r="7" fill="#f6f5f1" stroke="#1c1d24" stroke-width="2.5"/>
+<circle cx="342.9" cy="120" r="6" fill="#f6f5f1" stroke="#1c1d24" stroke-width="2.5"/>
+<circle cx="396" cy="120" r="6.5" fill="#2f3eb0" stroke="#f6f5f1" stroke-width="2"/>
+<text x="18" y="22" font-size="22" font-weight="500" font-family="'Fraunces Variable', 'Iowan Old Style', Georgia, serif">12:10</text>
+<text x="18" y="42" font-size="14">"Approve, start"</text>
+<text x="18" y="60" font-size="14" fill="#55565f">Backup (1.5 GB) first</text>
+<path d="M24 70 L24 110" fill="none" stroke="#c9c9cc" stroke-width="1" stroke-linecap="round"/>
+<text x="191.4" y="176" font-size="22" font-weight="500" text-anchor="middle" font-family="'Fraunces Variable', 'Iowan Old Style', Georgia, serif">12:13</text>
+<text x="191.4" y="196" font-size="14" text-anchor="middle">Run 1 fails: invalid_info</text>
+<text x="191.4" y="214" font-size="14" text-anchor="middle" fill="#55565f">stale temperature link on</text>
+<text x="191.4" y="232" font-size="14" text-anchor="middle" fill="#55565f">the old areas; field dropped</text>
+<text x="191.4" y="250" font-size="14" font-weight="600" text-anchor="middle">Run 2: 22 devices, 300 IDs</text>
+<text x="338.9" y="22" font-size="22" font-weight="500" text-anchor="end" font-family="'Fraunces Variable', 'Iowan Old Style', Georgia, serif">12:16</text>
+<text x="338.9" y="42" font-size="14" text-anchor="end">Dashboards saved,</text>
+<text x="338.9" y="60" font-size="14" text-anchor="end" fill="#55565f">checks pass</text>
+<text x="406" y="92" font-size="22" font-weight="500" text-anchor="end" fill="#2f3eb0" font-family="'Fraunces Variable', 'Iowan Old Style', Georgia, serif">12:17</text>
+<path d="M342.9 70 L342.9 110" fill="none" stroke="#c9c9cc" stroke-width="1" stroke-linecap="round"/>
+</g>
+</svg>

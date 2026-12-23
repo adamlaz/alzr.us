@@ -1,0 +1,15 @@
+---
+import lightSvg from '../../assets/diagrams/room-rename-voice-light.svg?raw';
+import darkSvg from '../../assets/diagrams/room-rename-voice-dark.svg?raw';
+import Chart from './Chart.astro';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  title="What Google can control, from about 270 items to 73"
+  caption="What I let Google control through Nabu Casa the following day."
+  maxWidth={460}
+>
+  Bar chart of entities exposed to Google. Before, about 270. After the first pass, 55, with 213 removed. After adding fans and bathroom lights, 63. After adding ten TV launcher scripts, 73, with 22 spoken aliases on top.
+</Chart>

@@ -1,0 +1,279 @@
+---
+title: "Tiny Tampa Bay"
+date: 2026-09-09
+description: "I wanted a little model airport on my TV. Now I can follow a tanker under the Sunshine Skyway from my couch."
+draft: false
+ogTreatment: default
+pullQuote: "One of my favorite pastimes on a long sail is looking up other people's boats."
+tags: ['ai-augmented-engineering', 'claude-code', 'side-projects', 'maps']
+depth: true
+---
+
+import Depth from '../../components/post/Depth.astro';
+import Video from '../../components/post/Video.astro';
+import Figure from '../../components/post/Figure.astro';
+import Note from '../../components/post/Note.astro';
+import TinyTampaPlansDiagram from '../../components/post/TinyTampaPlansDiagram.astro';
+import TinyTampaFeedDiagram from '../../components/post/TinyTampaFeedDiagram.astro';
+import PullQuote from '../../components/post/PullQuote.astro';
+import TinyTampaJoltChart from '../../components/post/TinyTampaJoltChart.astro';
+import Footnotes from '../../components/post/Footnotes.astro';
+
+There's not a whole lot to do on a long sail.
+
+One of my favorite pastimes is looking up other people's boats. You see a ship way off in the distance and you want to know what it is, where it came from and where it's going.
+
+<Depth min={2}>
+
+I'd look it up on AIS, the system ships use to broadcast their identity and position. Once you've got the name of the ship and an internet connection you can find out an awful lot about it.
+
+</Depth>
+
+<Depth min={3}>
+
+I love flying in and out of Tampa Bay for much the same reason. There are so many little airports around here. You look out the window and there are planes flying around below you and boats all over the bay.
+
+</Depth>
+
+When I came across Eliot Hertenstein's [Tiny SFO](https://tinysfo.com) on Hacker News, it was like watching a little model airport except all the planes were real. I wanted one for Tampa Bay to leave on my TV.
+
+Here's [Tiny Tampa Bay](https://tiny-tampa-bay.alzr.us/). Give the jet a second to get through the clouds.
+
+<Video
+  src="/video/writing/a-live-miniature-of-three-airports/tiny-tampa-intro.mp4"
+  poster="/images/writing/a-live-miniature-of-three-airports/tiny-tampa-opening-poster.jpg"
+  alt="Screen recording of the page opening. A jet flies across a solid field of clouds, leaving a contrail, and the clouds part to reveal the live map of Tampa Bay and the control panel."
+  caption="The opening, recorded from the live site."
+  width={1280}
+  height={720}
+  loop
+/>
+
+<Depth min={2}>
+
+On Sunday afternoon I asked Claude for Tampa International, St. Pete-Clearwater and Albert Whitted, the little airport on the water in downtown St. Pete. Peter O. Knight and MacDill brought us up to five.
+
+<Figure
+  src="/images/writing/a-live-miniature-of-three-airports/tiny-tampa-bay-map.jpg"
+  alt="A tilted, drawn map of Tampa Bay in muted greens and blues. Runways mark Tampa International at upper right, St. Pete-Clearwater at left and MacDill at lower right, with small labeled aircraft icons near them and long bridges crossing the water. A panel at upper left reads 'Live, 36 aircraft'."
+  width={1440}
+  height={900}
+  caption="The whole bay, live. This is the real site at 3:20 PM on a Saturday, with 36 aircraft on the map."
+/>
+
+</Depth>
+
+<Depth min={3}>
+
+## The baggage carts
+
+Zoom in on Tampa International and watch a jet pull up to the gate. About a minute after it stops, a little tug comes out with a couple of baggage carts.
+
+<Figure
+  src="/images/writing/a-live-miniature-of-three-airports/tiny-tampa-tampa-intl.jpg"
+  alt="A drawn, tilted close-up of Tampa International Airport: three long runways, the Main Terminal with Airside C, E and F, taxiways and apron, and a dozen small labeled aircraft such as AAL2364, UAL1010 and JBU1365 parked or moving. Open water lies at lower left."
+  width={1440}
+  height={900}
+  caption="Tampa International, live. Each label is a real flight; the planes are drawn from 3D models with airline paint."
+/>
+
+</Depth>
+
+<Depth max={2}>
+
+Watch a jet pull up to the gate. About a minute later a little tug comes out with the baggage carts.
+
+</Depth>
+
+I can tell you where the plane was seven and a half seconds ago.<Note id="1" /> I have absolutely no idea where the actual baggage carts are.
+
+<Depth min={2}>
+
+We made up the whole ground crew.
+
+</Depth>
+
+<Depth min={4}>
+
+The delay buys us a position on either side of the instant you're watching. By the time the plane on your screen starts to turn, we usually know where it came out of the turn. We can draw the path between the two reports.
+
+</Depth>
+
+<Depth min={5}>
+
+I had Claude Fable 5.2 and Antigravity plan the project independently, then asked them to work out their differences. Antigravity caught something I wouldn't have thought to look for.
+
+Take a little airplane you've drawn from above, lay it on a tilted map and rotate it to follow its heading. At some angles the plane would've stretched to about 1.4 times its size. They settled on drawing the shapes of the plane in perspective.
+
+<TinyTampaPlansDiagram />
+
+The joint plan ended with a list of where the two agents disagreed and what settled each question. A fresh session running Opus 5.5 did the build. We got up to 26 aircraft models and paint for 26 airlines.
+
+</Depth>
+
+<Depth min={3}>
+
+By Monday morning I had my version up next to Tiny SFO and was pointing out all the ways I liked his better.
+
+</Depth>
+
+<Depth min={4}>
+
+That afternoon the new address worked everywhere we tried it except my house. We'd asked my home DNS server for the site before it existed. It was sticking with that answer until 2:17.
+
+> "Amazing. It's after 217 and now it works."
+
+At 2:25 I asked Claude to compare the sites and give me a list of things to work on. It came back with five groups of features.
+
+> "build all 5 of those. now."
+
+</Depth>
+
+<Depth min={2}>
+
+## Where are the boats?
+
+I grew up on Long Island Sound. One of my first jobs was taking care of a fleet of more than a hundred boats, everything from kayaks to catamarans. I taught sailing, came down to Tampa for college and sailed here too.
+
+</Depth>
+
+It took me until Monday evening, a full day into building my little Tampa Bay, to think of putting boats in it.
+
+<Depth min={3}>
+
+I started by asking for cruise ships and the Sunshine Skyway. I wanted to see a ship come down the channel and go under the bridge. Well, there are tankers coming and going all day too. Why couldn't I just put the actual ships in?
+
+</Depth>
+
+Click on a tanker and you can look it up the same way I would on a sailboat. There's even a little Follow button.<Note id="2" />
+
+<Depth min={2}>
+
+We kept a few make-believe cruise ships, too. One leaves Tampa every 25 minutes. As soon as a real cruise ship shows up in the feed, the entire imaginary cruise line disappears.
+
+</Depth>
+
+<Depth min={4}>
+
+I could get the ship positions on my Mac almost immediately. When we ran the same code on a server in Virginia, the connection opened and just sat there. Frankfurt worked every time. So that's where we get the boat traffic for St. Pete.
+
+</Depth>
+
+<Depth min={5}>
+
+<TinyTampaFeedDiagram />
+
+An open stream keeps a server function running. We start a new stream before the old one expires. Leave a tab alone for 20 minutes and it switches to listening in short bursts.
+
+</Depth>
+
+<Depth min={3}>
+
+## A fishing trip for a friend
+
+I was going to send the link to a couple of friends. When you know exactly who's going to see a website you can have a lot of fun with the Easter eggs.
+
+On my map a friend of mine keeps a 24-foot Pathfinder on a canal in St. Pete. He takes it out into the bay, goes fishing, gets some scuba diving in and goes kiteboarding. When he's diving, there's a little red flag with a white stripe on the boat.
+
+</Depth>
+
+<Depth max={2}>
+
+There's also a friend of mine out there on a fishing trip. I took a few liberties with his luck.
+
+</Depth>
+
+<PullQuote>
+  When he's fishing, he's got a fish on the line every 30 seconds.
+</PullQuote>
+
+<Depth min={3}>
+
+I had to straighten something out across town, too.
+
+> "This needs to be a soccer stadium, not baseball. This is Al Lang."
+
+<Figure
+  src="/images/writing/a-live-miniature-of-three-airports/tiny-tampa-al-lang.jpg"
+  alt="A drawn close-up of Al Lang Stadium in St. Petersburg: a green soccer pitch with white markings and about twenty tiny players, a curved covered stand with green and gold seats, floodlights, a scoreboard reading 0-0 and Tampa Bay water to the right."
+  width={1440}
+  height={900}
+  caption="Al Lang, after the correction. The match is made up; the stadium sits where it really is."
+/>
+
+Some of the other Easter eggs only show up at certain hours or on certain dates. I'll leave a few for you to find.
+
+Between Sunday afternoon and Tuesday morning Claude wrote about 11,700 lines of TypeScript. I wrote none of it. I spent an hour or two on the whole thing doing stuff like deciding what my buddy should do when he was done fishing. I had a blast.
+
+</Depth>
+
+<Depth min={2}>
+
+## The view from the couch
+
+On my laptop I was clicking around, zooming in on things. In TV mode the camera does that for you. It might follow a plane coming in to land, pull back to show the whole bay and pick up another one taking off.
+
+</Depth>
+
+<Depth min={3}>
+
+> "I put this on my living room TV and it's a bit jittery."
+
+You have plenty of time to notice a little hitch in a pan when you're sitting on the couch.
+
+</Depth>
+
+<Depth min={4}>
+
+We started drawing the map ahead of the camera in a background worker and easing into the pan. The agent replayed the same 90 seconds twice. It was very careful to point out that the improvement it had measured was on my Mac. It had no idea what it looked like on my TV.
+
+</Depth>
+
+<Depth min={5}>
+
+<TinyTampaJoltChart />
+
+The biggest jump between frames went from 6.1 pixels to 0.3. What I really liked was the count of frames where the camera got ahead of the map and had to stretch a blurry copy of it. We went from 3,648 of those to one.
+
+</Depth>
+
+<Depth min={3} max={3}>
+
+We smoothed out the camera movement. The agent could tell me how much better it looked on my Mac. It had no idea what it looked like on the TV.
+
+</Depth>
+
+<Depth min={3}>
+
+I went and checked. It looked great.
+
+</Depth>
+
+<Depth min={2}>
+
+<Video
+  src="/video/writing/a-live-miniature-of-three-airports/tiny-tampa-tv-mode.mp4"
+  poster="/images/writing/a-live-miniature-of-three-airports/tiny-tampa-tv-mode-poster.jpg"
+  alt="Screen recording of TV mode. The camera glides across Old Tampa Bay from Tampa toward St. Pete-Clearwater while a small card in the corner names the aircraft it is following, a light plane arriving and then one departing."
+  caption="TV mode as it runs now: the camera glides from one aircraft to the next and a card in the corner says who it is. Recorded from the live site on a laptop."
+  width={1280}
+  height={720}
+  loop
+/>
+
+</Depth>
+
+Most of the time I just leave [the bay](https://tiny-tampa-bay.alzr.us/tv) on in the background. When I glance over, there's usually something interesting going on.
+
+<Footnotes
+  notes={[
+    {
+      id: '1',
+      body: "Aircraft positions come from <a href=\"https://adsb.fi/\">adsb.fi</a>. Once they're on the ground, we can move them up to 60 meters so two planes don't wind up parked on top of each other.",
+    },
+    {
+      id: '2',
+      body: "Vessel positions come from <a href=\"https://aisstream.io/\">aisstream.io</a>. A tab left alone for 20 minutes switches to listening in short bursts. Tiny Tampa Bay is an independent project with original code and artwork.",
+    },
+  ]}
+/>

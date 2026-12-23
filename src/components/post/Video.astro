@@ -1,0 +1,63 @@
+---
+interface Props {
+  src: string;
+  poster?: string;
+  /** Required text alternative: what the clip shows. */
+  alt: string;
+  caption?: string;
+  width?: number;
+  height?: number;
+  /** Silent looping clip (screen recording). Plays inline, muted, with controls. */
+  loop?: boolean;
+}
+
+const { src, poster, alt, caption, width, height, loop = false } = Astro.props;
+
+if (alt.trim() === '') {
+  throw new Error(`Video with src="${src}" needs alt text describing what the clip shows.`);
+}
+---
+
+<figure class="post-video">
+  <video
+    src={src}
+    poster={poster}
+    width={width}
+    height={height}
+    controls
+    playsinline
+    preload="none"
+    muted={loop}
+    loop={loop}
+    aria-label={alt}
+  >
+    <a href={src}>Download the clip</a>
+  </video>
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>
+
+<style>
+  .post-video {
+    margin: 2.5rem 0;
+  }
+
+  .post-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background: var(--surface);
+  }
+
+  figcaption {
+    margin-top: var(--space-xs);
+    font-family: var(--font-display);
+    font-variation-settings: 'opsz' 16, 'SOFT' 60, 'WONK' 0;
+    font-style: italic;
+    font-size: 0.92rem;
+    color: var(--text-soft);
+    text-wrap: balance;
+    text-align: center;
+  }
+</style>

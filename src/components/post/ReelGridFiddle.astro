@@ -1,0 +1,14 @@
+---
+import lightSvg from '../../assets/diagrams/reel-grid-fiddle-light.svg?raw';
+import darkSvg from '../../assets/diagrams/reel-grid-fiddle-dark.svg?raw';
+import Chart from './Chart.astro';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  title="Seven Americana takes, one without much fiddle"
+  caption="Gemini marked the parts where it heard fiddle or banjo. We cut the Americana version from the take at 34%. The others ranged from 56% to 87%."
+>
+  Bar chart of fiddle or banjo share in seven Americana takes: take k 34 percent, take m ending 7998 56, take i 62, take l 65, take m ending 1160 72, take f ending 4710 78, take f ending 7872 87. Take k, whose prompt said no fiddle and no banjo, is the one we used for the Americana version.
+</Chart>

@@ -1,0 +1,15 @@
+---
+import lightSvg from '../../assets/diagrams/use-setup-qa-light.svg?raw';
+import darkSvg from '../../assets/diagrams/use-setup-qa-dark.svg?raw';
+import Chart from './Chart.astro';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  maxWidth={420}
+  title="Who owned the tasks in QA?"
+  caption="One dot for each task in QA that Saturday night."
+>
+  Unit chart of 54 tasks in QA. 45 are mine and 9 belong to everyone else.
+</Chart>

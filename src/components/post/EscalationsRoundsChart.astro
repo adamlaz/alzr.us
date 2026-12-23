@@ -1,0 +1,15 @@
+---
+import lightSvg from '../../assets/diagrams/escalations-rounds-light.svg?raw';
+import darkSvg from '../../assets/diagrams/escalations-rounds-dark.svg?raw';
+import Chart from './Chart.astro';
+---
+
+<Chart
+  lightSvg={lightSvg}
+  darkSvg={darkSvg}
+  title="Thirteen rounds in five weeks, and the dates I promised"
+  caption="Each bar ends when Support got an answer. I have no record of a promised date for rounds 1 through 5. In round 6 we gave Support a date for each kind of fix."
+  maxWidth={520}
+>
+  Timeline of 13 rounds from November 9 to December 13. Rounds 1 to 5 each ran one to two days and have no recorded promise date. Round 6 ran November 20 to 21 against promised dates of November 23 and 24. Round 7 went back to Support on its November 27 date. Round 8 went back to Support November 28 against November 30. Round 9 went back to Support December 3 against December 4. Round 10 went back to Support December 9 against December 11. Round 11 went back to Support December 10 against December 11. Round 12 went back to Support on its December 12 date. Round 13 went back to Support December 12 against December 14.
+</Chart>
