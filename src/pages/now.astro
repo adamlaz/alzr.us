@@ -16,99 +16,53 @@ const posts = (await getCollection('writing', ({ data }) => !data.draft)).sort(
 const latest = posts[0];
 ---
 
-<BaseLayout title="Now -- alzr.us" description="What Adam Lazarus is working on this month, and what's next.">
+<BaseLayout title="Now -- alzr.us" description="What Adam Lazarus is up to in St. Pete.">
   <h1 class="route-title" transition:name="route-now">Now</h1>
-  <p class="kicker">
-    I keep this <a href="https://nownownow.com/about" rel="external">/now page</a> for the
-    stuff I'm working on lately. For the longer version, see <a href="/projects">Work</a>.
+  <p class="eyebrow dateline">
+    St. Pete · <time datetime={updated.toISOString()}>{formatted}</time>
   </p>
 
-  <h2 class="now-heading eyebrow">This month</h2>
-  <ul class="now-list">
-    <li>
-      <strong>Day job-</strong> I spent five weeks working through the tickets Support sent
-      to engineering. My favorite clue came from a woman who saw the
-      <a href="/writing/thirteen-rounds-of-support-escalations/">photo count in her library</a>
-      flash up for a split second. Then the page went blank.
-    </li>
-    <li>
-      <strong>Wednesdays-</strong> we're making
-      <a href="/writing/a-release-reel-on-a-120-bpm-grid/">videos of what we shipped</a>
-      so the rest of the company can see how it works. I used to do this for a living.
-      Now I can go to bed and have a five-minute cut waiting for me in the morning.
-      I gave the first one a C-.
-    </li>
-    <li>
-      <strong>On my TV-</strong> <a href="/writing/tiny-tampa-bay/">Tiny Tampa Bay</a>.
-      I wanted a little model airport with real planes coming and going. I ended up
-      putting in a Follow button so I could watch a tanker go under the Sunshine Skyway.
-    </li>
-    <li>
-      <strong>Writing-</strong> I've got <a href="/writing/">{posts.length} posts</a> up now.{
-        latest && (
-          <Fragment>
-            {' '}
-            Most recent- <a href={`/writing/${latest.id}/`}>{latest.data.title}</a>
-          </Fragment>
-        )
-      }
-    </li>
-  </ul>
-
-  <h2 class="now-heading eyebrow">Next</h2>
-  <ul class="now-list">
-    <li>
-      <strong>Support-</strong> if we know whose order it is and the files are in cold
-      storage, I'd like the person on the phone with the customer to be able to hit
-      Restore. I still owe them that button.
-    </li>
-    <li>
-      <strong>Hiring-</strong> the four roles that drew
-      <a href="/writing/816-applications-in-32-hours/">816 applications in 32 hours</a>
-      have me thinking about how much of an interview we can spend working on a problem
-      together. That's usually the part I enjoy most.
-    </li>
-  </ul>
-
-  <p class="updated">
-    Last updated <time datetime={updated.toISOString()}>{formatted}</time>
+  <p>
+    I owe <a href="/writing/thirteen-rounds-of-support-escalations/">our support team</a>
+    a Restore button. If you call about an old order, whoever picks up should be able to
+    get your home movies out of storage without waiting on me.
   </p>
+  <p>
+    We're <a href="/writing/816-applications-in-32-hours/">hiring for four roles</a>.
+    I'm trying to spend more of each interview working on a problem together.
+  </p>
+  <p>
+    At home I usually have <a href="/writing/tiny-tampa-bay/">Tiny Tampa Bay</a> on the TV.
+    Every so often I look up to see what's coming under the Skyway.
+  </p>
+
+  {
+    latest && (
+      <aside class="latest">
+        <span class="eyebrow">Latest post</span>
+        <a href={`/writing/${latest.id}/`}>{latest.data.title}</a>
+        <a class="archive" href="/writing/">All {posts.length} posts</a>
+      </aside>
+    )
+  }
 </BaseLayout>
 
 <style>
-  /* .kicker and .eyebrow are shared primitives in global.css. */
-  .now-heading {
-    margin: var(--space-xl) 0 0;
+  .dateline {
+    margin-bottom: var(--intro-gap);
   }
 
-  .now-list {
-    list-style: none;
-    margin: 0;
-    padding: 0;
+  .latest {
+    margin-top: var(--space-lg);
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--rule);
+    display: grid;
+    justify-items: start;
+    gap: var(--space-2xs);
   }
 
-  .now-list li {
-    padding: var(--list-gap) 0;
-    border-bottom: 1px solid var(--rule);
-    color: var(--text);
-  }
-
-  .now-list li:last-child {
-    border-bottom: 0;
-  }
-
-  .now-list strong {
-    font-family: var(--font-display);
-    font-variation-settings: 'opsz' 18, 'SOFT' 50, 'WONK' 0;
-    font-weight: 500;
-    color: var(--text);
-    margin-right: var(--space-2xs);
-  }
-
-  .updated {
-    margin-top: var(--space-xl);
-    font-family: var(--font-mono);
-    font-size: var(--text-eyebrow);
-    color: var(--text-muted);
+  .archive {
+    font-size: 0.9rem;
+    color: var(--text-soft);
   }
 </style>
